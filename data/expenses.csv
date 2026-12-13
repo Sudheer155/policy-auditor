@@ -1,0 +1,1005 @@
+claim_id,employee_id,employee_name,department,city,category,amount,expense_date,submission_date,manager_approved,director_approved,description
+E0927,EMP021,Swathi,Sales,Mumbai,hotel,3709,2026-09-01,2026-09-22,no,no,Hotel stay for client visit
+E0631,EMP029,Sunita,Finance,Delhi,local_travel,908,2026-01-22,2026-02-08,no,no,Cab for client meeting
+E0683,EMP011,Pooja,Sales,Jaipur,equipment,18174,2026-06-29,2026-07-15,yes,no,Office equipment purchase
+E0515,EMP016,Harish,Sales,Guntur,local_travel,1031,2026-01-06,2026-01-31,no,no,Cab for client meeting
+E0366,EMP008,Vikram,HR,Jaipur,equipment,8840,2026-01-30,2026-02-21,no,no,Office equipment purchase
+E0656,EMP013,Neha,HR,Pune,local_travel,1933,2026-07-02,2026-07-17,no,no,Cab for client meeting
+E0657,EMP010,Rahul,Marketing,Chennai,local_travel,1055,2026-09-28,2026-10-18,no,no,Cab for client meeting
+E0530,EMP017,Anita,Engineering,Bengaluru,meals,340,2026-01-09,2026-01-29,no,no,Meals during business travel
+E0322,EMP025,Rekha,Marketing,Jaipur,equipment,6962,2026-03-12,2026-03-26,no,no,Office equipment purchase
+E0071,EMP017,Anita,Engineering,Guntur,local_travel,1413,2026-07-28,2026-08-19,no,no,Cab for client meeting
+E0891,EMP029,Sunita,Finance,Chennai,local_travel,943,2026-05-12,2026-05-18,no,no,Cab for client meeting
+E0372,EMP006,Anil,Sales,Pune,hotel,4029,2026-06-02,2026-06-04,no,no,Hotel stay for client visit
+E0768,EMP026,Mohan,Sales,Delhi,equipment,10497,2026-06-08,2026-06-28,yes,no,Office equipment purchase
+E0457,EMP009,Divya,Finance,Bengaluru,flight,7549,2026-06-08,2026-06-17,no,no,Economy flight for project work
+E0248,EMP021,Swathi,Sales,Delhi,meals,1245,2026-03-04,2026-03-21,no,no,Meals during business travel
+E0612,EMP006,Anil,Sales,Kolkata,flight,16751,2026-08-04,2026-08-20,no,no,Economy flight for project work
+E0706,EMP025,Rekha,Marketing,Bengaluru,flight,15443,2026-07-07,2026-07-27,no,no,Economy flight for project work
+E0979,EMP015,Lakshmi,Marketing,Chennai,equipment,18203,2026-01-16,2026-01-18,no,no,Office equipment purchase
+E0299,EMP026,Mohan,Sales,Hyderabad,local_travel,354,2026-07-28,2026-08-21,no,no,Cab for client meeting
+E0102,EMP019,Deepa,Finance,Mumbai,equipment,13911,2026-02-16,2026-03-09,yes,no,Office equipment purchase
+E0960,EMP025,Rekha,Marketing,Delhi,hotel,9091,2026-08-13,2026-08-24,no,no,Hotel stay for client visit
+E0606,EMP010,Rahul,Marketing,Bengaluru,equipment,13398,2026-06-04,2026-06-09,yes,no,Office equipment purchase
+E0214,EMP019,Deepa,Finance,Guntur,flight,19817,2026-08-24,2026-09-10,no,no,Economy flight for project work
+E0238,EMP013,Neha,HR,Mumbai,local_travel,551,2026-02-02,2026-02-03,no,no,Cab for client meeting
+E0594,EMP027,Kavya,Engineering,Hyderabad,meals,1292,2026-02-02,2026-02-27,no,no,Meals during business travel
+E0282,EMP005,Kiran,Marketing,Guntur,hotel,2598,2026-09-03,2026-09-26,no,no,Hotel stay for client visit
+E0378,EMP013,Neha,HR,Guntur,equipment,3842,2026-04-09,2026-04-14,no,no,Office equipment purchase
+E0287,EMP021,Swathi,Sales,Vijayawada,equipment,1538,2026-09-25,2026-10-14,no,no,Office equipment purchase
+E0389,EMP022,Naveen,Engineering,Kolkata,equipment,4808,2026-04-20,2026-05-13,no,no,Office equipment purchase
+E0884,EMP005,Kiran,Marketing,Vijayawada,local_travel,1011,2026-08-26,2026-09-16,no,no,Cab for client meeting
+E0718,EMP018,Sanjay,HR,Pune,flight,4174,2026-01-05,2026-01-08,no,no,Economy flight for project work
+E0794,EMP012,Suresh,Engineering,Bengaluru,equipment,16843,2026-04-27,2026-05-22,yes,no,Office equipment purchase
+E0097,EMP013,Neha,HR,Mumbai,equipment,19864,2026-01-08,2026-01-20,yes,no,Office equipment purchase
+E0245,EMP020,Varun,Marketing,Bengaluru,local_travel,1741,2026-08-28,2026-09-20,no,no,Cab for client meeting
+E0747,EMP006,Anil,Sales,Hyderabad,equipment,5262,2026-05-15,2026-05-16,no,no,Office equipment purchase
+E0077,EMP022,Naveen,Engineering,Jaipur,local_travel,742,2026-03-09,2026-04-02,no,no,Cab for client meeting
+E0934,EMP026,Mohan,Sales,Delhi,flight,8466,2026-04-07,2026-04-25,no,no,Economy flight for project work
+E0210,EMP009,Divya,Finance,Bengaluru,meals,1306,2026-03-02,2026-03-24,no,no,Meals during business travel
+E0260,EMP012,Suresh,Engineering,Kolkata,flight,8201,2026-07-14,2026-07-24,no,no,Economy flight for project work
+E0159,EMP029,Sunita,Finance,Hyderabad,meals,1097,2026-09-10,2026-09-14,no,no,Meals during business travel
+E0496,EMP020,Varun,Marketing,Guntur,meals,1123,2026-07-07,2026-07-08,no,no,Meals during business travel
+E0527,EMP028,Rohit,HR,Guntur,hotel,2493,2026-03-13,2026-03-29,no,no,Hotel stay for client visit
+E0332,EMP003,Arjun,HR,Hyderabad,flight,17861,2026-02-04,2026-02-10,no,no,Economy flight for project work
+E0953,EMP026,Mohan,Sales,Pune,hotel,6187,2026-03-13,2026-03-24,no,no,Hotel stay for client visit
+E0315,EMP003,Arjun,HR,Guntur,local_travel,1553,2026-06-02,2026-06-12,no,no,Cab for client meeting
+E0295,EMP023,Geeta,HR,Bengaluru,meals,329,2026-08-27,2026-08-29,no,no,Meals during business travel
+E0382,EMP015,Lakshmi,Marketing,Mumbai,meals,442,2026-06-11,2026-06-17,no,no,Meals during business travel
+E0921,EMP017,Anita,Engineering,Pune,equipment,7221,2026-09-16,2026-10-11,no,no,Office equipment purchase
+E0804,EMP024,Ajay,Finance,Pune,meals,876,2026-03-04,2026-03-20,no,no,Meals during business travel
+E0955,EMP003,Arjun,HR,Pune,hotel,6076,2026-07-28,2026-08-14,no,no,Hotel stay for client visit
+E0622,EMP027,Kavya,Engineering,Delhi,flight,12651,2026-09-07,2026-09-14,no,no,Economy flight for project work
+E0719,EMP010,Rahul,Marketing,Jaipur,equipment,21890,2026-09-22,2026-10-10,yes,no,Office equipment purchase
+E0060,EMP021,Swathi,Sales,Guntur,hotel,2535,2026-05-19,2026-05-25,no,no,Hotel stay for client visit
+E0626,EMP006,Anil,Sales,Pune,local_travel,856,2026-08-21,2026-08-23,no,no,Cab for client meeting
+E0559,EMP004,Sneha,Finance,Jaipur,hotel,3527,2026-04-06,2026-04-14,no,no,Hotel stay for client visit
+E0784,EMP025,Rekha,Marketing,Kolkata,flight,14755,2026-06-10,2026-06-26,no,no,Economy flight for project work
+E0381,EMP021,Swathi,Sales,Mumbai,equipment,9570,2026-07-08,2026-07-31,no,no,Office equipment purchase
+E0055,EMP015,Lakshmi,Marketing,Hyderabad,local_travel,423,2026-06-08,2026-06-28,no,no,Cab for client meeting
+E0024,EMP001,Ravi,Sales,Bengaluru,flight,17867,2026-05-19,2026-06-05,no,no,Economy flight for project work
+E0031,EMP021,Swathi,Sales,Pune,local_travel,1475,2026-07-15,2026-07-30,no,no,Cab for client meeting
+E0877,EMP024,Ajay,Finance,Mumbai,meals,456,2026-05-05,2026-05-27,no,no,Meals during business travel
+E0430,EMP012,Suresh,Engineering,Vijayawada,meals,1133,2026-02-04,2026-02-24,no,no,Meals during business travel
+E0011,EMP008,Vikram,HR,Delhi,local_travel,1851,2026-02-25,2026-03-10,no,no,Cab for client meeting
+E0817,EMP019,Deepa,Finance,Pune,flight,14485,2026-02-24,2026-03-10,no,no,Economy flight for project work
+E0810,EMP005,Kiran,Marketing,Pune,meals,1430,2026-04-08,2026-04-28,no,no,Meals during business travel
+E0483,EMP018,Sanjay,HR,Vijayawada,meals,557,2026-03-27,2026-04-07,no,no,Meals during business travel
+E0446,EMP020,Varun,Marketing,Delhi,meals,897,2026-07-27,2026-08-21,no,no,Meals during business travel
+E0200,EMP016,Harish,Sales,Mumbai,hotel,4493,2026-03-05,2026-03-09,no,no,Hotel stay for client visit
+E0501,EMP015,Lakshmi,Marketing,Bengaluru,local_travel,1698,2026-09-15,2026-10-03,no,no,Cab for client meeting
+E0774,EMP014,Manoj,Finance,Guntur,meals,633,2026-09-24,2026-09-29,no,no,Meals during business travel
+E0108,EMP016,Harish,Sales,Chennai,meals,458,2026-03-04,2026-03-23,no,no,Meals during business travel
+E0219,EMP023,Geeta,HR,Jaipur,equipment,18968,2026-06-04,2026-06-19,yes,no,Office equipment purchase
+E0421,EMP029,Sunita,Finance,Guntur,local_travel,1150,2026-09-16,2026-10-01,no,no,Cab for client meeting
+E0175,EMP021,Swathi,Sales,Pune,equipment,11376,2026-09-11,2026-09-29,yes,no,Office equipment purchase
+E0721,EMP020,Varun,Marketing,Vijayawada,local_travel,1671,2026-09-04,2026-09-27,no,no,Cab for client meeting
+E0520,EMP021,Swathi,Sales,Mumbai,hotel,2815,2026-08-28,2026-08-29,no,no,Hotel stay for client visit
+E0454,EMP012,Suresh,Engineering,Mumbai,hotel,2734,2026-07-21,2026-07-22,no,no,Hotel stay for client visit
+E0930,EMP004,Sneha,Finance,Chennai,hotel,6255,2026-02-25,2026-03-21,no,no,Hotel stay for client visit
+E0040,EMP005,Kiran,Marketing,Vijayawada,meals,1118,2026-04-08,2026-04-17,no,no,Meals during business travel
+E0552,EMP023,Geeta,HR,Delhi,equipment,9616,2026-02-13,2026-03-01,no,no,Office equipment purchase
+E0820,EMP004,Sneha,Finance,Jaipur,hotel,4140,2026-09-28,2026-09-29,no,no,Hotel stay for client visit
+E0352,EMP019,Deepa,Finance,Delhi,local_travel,953,2026-06-11,2026-07-05,no,no,Cab for client meeting
+E0067,EMP022,Naveen,Engineering,Pune,local_travel,1742,2026-05-12,2026-05-21,no,no,Cab for client meeting
+E0278,EMP015,Lakshmi,Marketing,Bengaluru,hotel,4234,2026-09-24,2026-09-29,no,no,Hotel stay for client visit
+E0068,EMP028,Rohit,HR,Delhi,meals,983,2026-09-02,2026-09-10,no,no,Meals during business travel
+E0907,EMP029,Sunita,Finance,Chennai,local_travel,838,2026-03-03,2026-03-11,no,no,Cab for client meeting
+E0915,EMP018,Sanjay,HR,Kolkata,flight,12657,2026-04-10,2026-04-28,no,no,Economy flight for project work
+E0945,EMP030,Tarun,Marketing,Guntur,hotel,5000,2026-02-13,2026-03-09,no,no,Hotel stay for client visit
+E0297,EMP013,Neha,HR,Hyderabad,local_travel,1155,2026-09-04,2026-09-13,no,no,Cab for client meeting
+E0619,EMP007,Meera,Engineering,Guntur,hotel,2841,2026-05-20,2026-06-11,no,no,Hotel stay for client visit
+E0599,EMP001,Ravi,Sales,Jaipur,meals,648,2026-01-05,2026-01-16,no,no,Meals during business travel
+E0905,EMP021,Swathi,Sales,Guntur,local_travel,424,2026-01-26,2026-02-19,no,no,Cab for client meeting
+E0849,EMP008,Vikram,HR,Kolkata,meals,608,2026-05-08,2026-05-17,no,no,Meals during business travel
+E0424,EMP019,Deepa,Finance,Vijayawada,local_travel,1296,2026-08-06,2026-08-16,no,no,Cab for client meeting
+E0758,EMP029,Sunita,Finance,Mumbai,flight,12713,2026-04-13,2026-04-24,no,no,Economy flight for project work
+E0313,EMP020,Varun,Marketing,Kolkata,local_travel,539,2026-04-17,2026-04-21,no,no,Cab for client meeting
+E0185,EMP004,Sneha,Finance,Pune,meals,1189,2026-05-06,2026-05-19,no,no,Meals during business travel
+E0333,EMP015,Lakshmi,Marketing,Pune,flight,18867,2026-03-19,2026-03-30,no,no,Economy flight for project work
+E0089,EMP005,Kiran,Marketing,Delhi,meals,1134,2026-06-16,2026-07-11,no,no,Meals during business travel
+E0064,EMP012,Suresh,Engineering,Mumbai,local_travel,1940,2026-04-22,2026-05-14,no,no,Cab for client meeting
+E0831,EMP023,Geeta,HR,Vijayawada,equipment,10387,2026-02-03,2026-02-28,yes,no,Office equipment purchase
+E0577,EMP006,Anil,Sales,Hyderabad,local_travel,1779,2026-01-20,2026-02-02,no,no,Cab for client meeting
+E0216,EMP016,Harish,Sales,Mumbai,flight,4993,2026-07-29,2026-08-12,no,no,Economy flight for project work
+E0605,EMP018,Sanjay,HR,Bengaluru,local_travel,1548,2026-07-06,2026-07-14,no,no,Cab for client meeting
+E0549,EMP012,Suresh,Engineering,Bengaluru,hotel,6066,2026-09-29,2026-10-16,no,no,Hotel stay for client visit
+E0291,EMP028,Rohit,HR,Mumbai,equipment,13794,2026-09-02,2026-09-04,yes,no,Office equipment purchase
+E0788,EMP007,Meera,Engineering,Pune,equipment,20334,2026-01-23,2026-02-10,yes,no,Office equipment purchase
+E0888,EMP027,Kavya,Engineering,Mumbai,hotel,6287,2026-06-30,2026-07-10,no,no,Hotel stay for client visit
+E0964,EMP027,Kavya,Engineering,Bengaluru,meals,2763,2026-08-19,2026-09-08,no,no,Meals during business travel
+E0943,EMP005,Kiran,Marketing,Kolkata,hotel,3456,2026-03-16,2026-03-25,no,no,Hotel stay for client visit
+E0742,EMP022,Naveen,Engineering,Hyderabad,equipment,23706,2026-01-29,2026-02-11,yes,no,Office equipment purchase
+E0978,EMP018,Sanjay,HR,Chennai,equipment,19783,2026-02-19,2026-02-25,no,no,Office equipment purchase
+E0695,EMP030,Tarun,Marketing,Vijayawada,hotel,4033,2026-04-21,2026-05-14,no,no,Hotel stay for client visit
+E0990,EMP005,Kiran,Marketing,Bengaluru,meals,1372,2026-08-13,2026-10-12,no,no,Meals during business travel
+E0310,EMP017,Anita,Engineering,Delhi,flight,7511,2026-07-27,2026-08-07,no,no,Economy flight for project work
+E0087,EMP021,Swathi,Sales,Chennai,flight,7835,2026-01-07,2026-02-01,no,no,Economy flight for project work
+E0729,EMP023,Geeta,HR,Vijayawada,flight,8806,2026-04-03,2026-04-27,no,no,Economy flight for project work
+E0517,EMP014,Manoj,Finance,Pune,equipment,8137,2026-04-23,2026-05-09,no,no,Office equipment purchase
+E0311,EMP001,Ravi,Sales,Chennai,local_travel,332,2026-04-10,2026-04-26,no,no,Cab for client meeting
+E0537,EMP013,Neha,HR,Chennai,hotel,6054,2026-03-03,2026-03-11,no,no,Hotel stay for client visit
+E0137,EMP028,Rohit,HR,Kolkata,flight,12743,2026-08-12,2026-08-22,no,no,Economy flight for project work
+E0922,EMP010,Rahul,Marketing,Bengaluru,equipment,21088,2026-06-19,2026-07-03,yes,no,Office equipment purchase
+E0466,EMP030,Tarun,Marketing,Guntur,flight,6731,2026-04-17,2026-05-06,no,no,Economy flight for project work
+E0846,EMP003,Arjun,HR,Chennai,local_travel,688,2026-07-28,2026-08-19,no,no,Cab for client meeting
+E0262,EMP022,Naveen,Engineering,Delhi,local_travel,1242,2026-07-21,2026-07-31,no,no,Cab for client meeting
+E0487,EMP009,Divya,Finance,Chennai,hotel,3685,2026-02-06,2026-02-25,no,no,Hotel stay for client visit
+E0169,EMP024,Ajay,Finance,Mumbai,flight,13426,2026-09-04,2026-09-27,no,no,Economy flight for project work
+E0829,EMP016,Harish,Sales,Delhi,hotel,3190,2026-02-19,2026-02-22,no,no,Hotel stay for client visit
+E0448,EMP006,Anil,Sales,Pune,equipment,15150,2026-02-17,2026-03-14,yes,no,Office equipment purchase
+E0140,EMP006,Anil,Sales,Vijayawada,meals,353,2026-01-06,2026-01-20,no,no,Meals during business travel
+E0740,EMP025,Rekha,Marketing,Hyderabad,hotel,2835,2026-01-21,2026-02-02,no,no,Hotel stay for client visit
+E0665,EMP012,Suresh,Engineering,Kolkata,equipment,23015,2026-09-21,2026-10-01,yes,no,Office equipment purchase
+E0854,EMP013,Neha,HR,Vijayawada,meals,773,2026-04-28,2026-05-23,no,no,Meals during business travel
+E0441,EMP022,Naveen,Engineering,Vijayawada,local_travel,1254,2026-01-21,2026-01-27,no,no,Cab for client meeting
+E1000,EMP004,Sneha,Finance,Hyderabad,local_travel,586,2026-01-30,2026-02-12,no,no,Cab for client meeting
+E0532,EMP022,Naveen,Engineering,Pune,meals,1461,2026-08-19,2026-08-26,no,no,Meals during business travel
+E0056,EMP027,Kavya,Engineering,Mumbai,equipment,22884,2026-02-27,2026-03-04,yes,no,Office equipment purchase
+E0121,EMP003,Arjun,HR,Vijayawada,hotel,2782,2026-05-08,2026-06-01,no,no,Hotel stay for client visit
+E0529,EMP010,Rahul,Marketing,Guntur,local_travel,1904,2026-03-16,2026-03-29,no,no,Cab for client meeting
+E0026,EMP025,Rekha,Marketing,Bengaluru,meals,965,2026-01-05,2026-01-25,no,no,Meals during business travel
+E0073,EMP004,Sneha,Finance,Hyderabad,equipment,2253,2026-06-30,2026-07-24,no,no,Office equipment purchase
+E0045,EMP024,Ajay,Finance,Pune,local_travel,1526,2026-09-11,2026-09-16,no,no,Cab for client meeting
+E0250,EMP006,Anil,Sales,Hyderabad,meals,604,2026-03-24,2026-04-18,no,no,Meals during business travel
+E0395,EMP030,Tarun,Marketing,Vijayawada,hotel,2246,2026-02-09,2026-02-25,no,no,Hotel stay for client visit
+E0913,EMP026,Mohan,Sales,Guntur,meals,1343,2026-07-01,2026-07-16,no,no,Meals during business travel
+E0899,EMP010,Rahul,Marketing,Guntur,meals,1060,2026-09-17,2026-09-29,no,no,Meals during business travel
+E0746,EMP013,Neha,HR,Vijayawada,meals,444,2026-08-12,2026-08-21,no,no,Meals during business travel
+E0199,EMP010,Rahul,Marketing,Kolkata,hotel,4871,2026-03-05,2026-03-10,no,no,Hotel stay for client visit
+E0815,EMP029,Sunita,Finance,Bengaluru,flight,3039,2026-08-13,2026-08-30,no,no,Economy flight for project work
+E0356,EMP015,Lakshmi,Marketing,Chennai,hotel,2155,2026-08-07,2026-08-12,no,no,Hotel stay for client visit
+E0324,EMP030,Tarun,Marketing,Bengaluru,meals,860,2026-04-30,2026-05-12,no,no,Meals during business travel
+E0875,EMP021,Swathi,Sales,Hyderabad,local_travel,1339,2026-08-20,2026-09-14,no,no,Cab for client meeting
+E0826,EMP024,Ajay,Finance,Guntur,equipment,14045,2026-03-16,2026-04-07,yes,no,Office equipment purchase
+E0236,EMP014,Manoj,Finance,Kolkata,flight,17484,2026-09-24,2026-09-28,no,no,Economy flight for project work
+E0579,EMP027,Kavya,Engineering,Mumbai,hotel,2505,2026-04-28,2026-05-03,no,no,Hotel stay for client visit
+E0946,EMP011,Pooja,Sales,Mumbai,hotel,8000,2026-09-09,2026-09-15,no,no,Hotel stay for client visit
+E0940,EMP001,Ravi,Sales,Hyderabad,hotel,4440,2026-06-08,2026-06-09,no,no,Hotel stay for client visit
+E0904,EMP007,Meera,Engineering,Vijayawada,hotel,4727,2026-09-04,2026-09-17,no,no,Hotel stay for client visit
+E0300,EMP006,Anil,Sales,Pune,flight,14109,2026-09-16,2026-10-09,no,no,Economy flight for project work
+E0061,EMP018,Sanjay,HR,Vijayawada,flight,17014,2026-01-09,2026-01-13,no,no,Economy flight for project work
+E0328,EMP022,Naveen,Engineering,Bengaluru,equipment,6609,2026-06-26,2026-07-15,no,no,Office equipment purchase
+E0528,EMP003,Arjun,HR,Chennai,hotel,5138,2026-02-26,2026-03-02,no,no,Hotel stay for client visit
+E0600,EMP011,Pooja,Sales,Chennai,equipment,5275,2026-06-19,2026-06-21,no,no,Office equipment purchase
+E0542,EMP014,Manoj,Finance,Vijayawada,local_travel,1671,2026-07-29,2026-08-01,no,no,Cab for client meeting
+E0650,EMP012,Suresh,Engineering,Mumbai,hotel,3981,2026-08-21,2026-08-27,no,no,Hotel stay for client visit
+E0771,EMP022,Naveen,Engineering,Bengaluru,local_travel,710,2026-07-15,2026-07-16,no,no,Cab for client meeting
+E0597,EMP019,Deepa,Finance,Guntur,hotel,4325,2026-03-18,2026-04-06,no,no,Hotel stay for client visit
+E0543,EMP005,Kiran,Marketing,Vijayawada,equipment,21186,2026-05-27,2026-05-30,yes,no,Office equipment purchase
+E0782,EMP011,Pooja,Sales,Bengaluru,flight,3158,2026-05-11,2026-05-19,no,no,Economy flight for project work
+E0306,EMP021,Swathi,Sales,Delhi,hotel,7498,2026-07-31,2026-08-12,no,no,Hotel stay for client visit
+E0319,EMP003,Arjun,HR,Jaipur,meals,376,2026-06-12,2026-06-25,no,no,Meals during business travel
+E0482,EMP026,Mohan,Sales,Delhi,local_travel,1486,2026-03-30,2026-04-23,no,no,Cab for client meeting
+E0494,EMP013,Neha,HR,Bengaluru,equipment,19835,2026-04-10,2026-04-26,yes,no,Office equipment purchase
+E0266,EMP023,Geeta,HR,Bengaluru,local_travel,1472,2026-09-22,2026-10-04,no,no,Cab for client meeting
+E0111,EMP023,Geeta,HR,Delhi,meals,1412,2026-02-26,2026-03-21,no,no,Meals during business travel
+E0469,EMP022,Naveen,Engineering,Chennai,local_travel,617,2026-03-24,2026-04-16,no,no,Cab for client meeting
+E0737,EMP026,Mohan,Sales,Hyderabad,equipment,14840,2026-09-29,2026-10-03,yes,no,Office equipment purchase
+E0526,EMP022,Naveen,Engineering,Chennai,equipment,18021,2026-08-20,2026-08-21,yes,no,Office equipment purchase
+E0257,EMP020,Varun,Marketing,Chennai,equipment,11535,2026-09-18,2026-09-23,yes,no,Office equipment purchase
+E0261,EMP022,Naveen,Engineering,Pune,flight,14087,2026-06-25,2026-06-28,no,no,Economy flight for project work
+E0545,EMP021,Swathi,Sales,Pune,local_travel,1301,2026-06-12,2026-07-05,no,no,Cab for client meeting
+E0406,EMP010,Rahul,Marketing,Guntur,equipment,8762,2026-03-19,2026-04-10,no,no,Office equipment purchase
+E0429,EMP005,Kiran,Marketing,Mumbai,hotel,5378,2026-03-23,2026-03-24,no,no,Hotel stay for client visit
+E0629,EMP025,Rekha,Marketing,Vijayawada,local_travel,947,2026-05-01,2026-05-19,no,no,Cab for client meeting
+E0502,EMP004,Sneha,Finance,Delhi,equipment,19766,2026-05-22,2026-06-16,yes,no,Office equipment purchase
+E0433,EMP001,Ravi,Sales,Vijayawada,local_travel,687,2026-08-13,2026-08-19,no,no,Cab for client meeting
+E0732,EMP005,Kiran,Marketing,Kolkata,local_travel,1748,2026-03-16,2026-03-30,no,no,Cab for client meeting
+E0138,EMP020,Varun,Marketing,Jaipur,equipment,2973,2026-02-24,2026-03-21,no,no,Office equipment purchase
+E0358,EMP007,Meera,Engineering,Bengaluru,hotel,6249,2026-07-16,2026-07-27,no,no,Hotel stay for client visit
+E0929,EMP017,Anita,Engineering,Jaipur,hotel,3088,2026-02-10,2026-02-20,no,no,Hotel stay for client visit
+E0222,EMP014,Manoj,Finance,Kolkata,local_travel,916,2026-08-11,2026-08-22,no,no,Cab for client meeting
+E0754,EMP018,Sanjay,HR,Vijayawada,equipment,16560,2026-01-09,2026-01-13,yes,no,Office equipment purchase
+E0595,EMP012,Suresh,Engineering,Jaipur,meals,995,2026-04-03,2026-04-09,no,no,Meals during business travel
+E0558,EMP030,Tarun,Marketing,Chennai,local_travel,952,2026-06-17,2026-06-26,no,no,Cab for client meeting
+E0364,EMP010,Rahul,Marketing,Hyderabad,meals,286,2026-07-01,2026-07-16,no,no,Meals during business travel
+E0524,EMP014,Manoj,Finance,Hyderabad,flight,10672,2026-02-20,2026-03-15,no,no,Economy flight for project work
+E0209,EMP025,Rekha,Marketing,Chennai,meals,872,2026-01-06,2026-01-15,no,no,Meals during business travel
+E0779,EMP029,Sunita,Finance,Jaipur,local_travel,242,2026-04-14,2026-04-25,no,no,Cab for client meeting
+E0335,EMP008,Vikram,HR,Delhi,equipment,11456,2026-08-31,2026-09-04,yes,no,Office equipment purchase
+E0211,EMP012,Suresh,Engineering,Bengaluru,hotel,2121,2026-05-06,2026-05-25,no,no,Hotel stay for client visit
+E0351,EMP023,Geeta,HR,Vijayawada,equipment,17051,2026-01-13,2026-01-25,yes,no,Office equipment purchase
+E0079,EMP007,Meera,Engineering,Vijayawada,local_travel,360,2026-06-08,2026-06-21,no,no,Cab for client meeting
+E0030,EMP007,Meera,Engineering,Jaipur,equipment,14865,2026-04-17,2026-05-10,yes,no,Office equipment purchase
+E0281,EMP008,Vikram,HR,Delhi,flight,15285,2026-01-19,2026-01-30,no,no,Economy flight for project work
+E0508,EMP027,Kavya,Engineering,Bengaluru,equipment,7770,2026-04-20,2026-04-22,no,no,Office equipment purchase
+E0653,EMP021,Swathi,Sales,Chennai,meals,751,2026-09-24,2026-09-25,no,no,Meals during business travel
+E0947,EMP016,Harish,Sales,Guntur,meals,1500,2026-02-02,2026-02-27,no,no,Meals during business travel
+E0290,EMP003,Arjun,HR,Vijayawada,hotel,3477,2026-09-21,2026-10-08,no,no,Hotel stay for client visit
+E0166,EMP010,Rahul,Marketing,Hyderabad,equipment,1084,2026-08-21,2026-09-08,no,no,Office equipment purchase
+E0762,EMP023,Geeta,HR,Mumbai,meals,1140,2026-06-23,2026-06-25,no,no,Meals during business travel
+E0498,EMP022,Naveen,Engineering,Kolkata,equipment,14406,2026-08-05,2026-08-28,yes,no,Office equipment purchase
+E0463,EMP011,Pooja,Sales,Bengaluru,equipment,10844,2026-04-17,2026-05-03,yes,no,Office equipment purchase
+E0066,EMP001,Ravi,Sales,Bengaluru,meals,1044,2026-04-06,2026-04-30,no,no,Meals during business travel
+E0142,EMP028,Rohit,HR,Hyderabad,local_travel,1539,2026-08-25,2026-08-28,no,no,Cab for client meeting
+E0276,EMP021,Swathi,Sales,Hyderabad,meals,306,2026-09-08,2026-09-20,no,no,Meals during business travel
+E0952,EMP017,Anita,Engineering,Jaipur,hotel,7357,2026-02-20,2026-02-28,no,no,Hotel stay for client visit
+E0583,EMP006,Anil,Sales,Kolkata,hotel,2207,2026-08-14,2026-09-07,no,no,Hotel stay for client visit
+E0465,EMP011,Pooja,Sales,Jaipur,flight,10943,2026-07-16,2026-07-25,no,no,Economy flight for project work
+E0669,EMP029,Sunita,Finance,Pune,local_travel,1714,2026-06-23,2026-07-05,no,no,Cab for client meeting
+E0320,EMP025,Rekha,Marketing,Vijayawada,flight,16460,2026-02-11,2026-02-16,no,no,Economy flight for project work
+E0716,EMP028,Rohit,HR,Kolkata,equipment,3884,2026-09-17,2026-10-02,no,no,Office equipment purchase
+E0307,EMP005,Kiran,Marketing,Bengaluru,equipment,2020,2026-08-17,2026-08-19,no,no,Office equipment purchase
+E0308,EMP025,Rekha,Marketing,Delhi,meals,683,2026-07-09,2026-07-22,no,no,Meals during business travel
+E0825,EMP016,Harish,Sales,Vijayawada,local_travel,1236,2026-05-14,2026-05-24,no,no,Cab for client meeting
+E0334,EMP005,Kiran,Marketing,Guntur,local_travel,916,2026-07-13,2026-07-30,no,no,Cab for client meeting
+E0050,EMP011,Pooja,Sales,Jaipur,equipment,18130,2026-05-18,2026-05-25,yes,no,Office equipment purchase
+E0731,EMP009,Divya,Finance,Pune,flight,11134,2026-07-27,2026-08-07,no,no,Economy flight for project work
+E0003,EMP017,Anita,Engineering,Chennai,hotel,3905,2026-04-16,2026-05-09,no,no,Hotel stay for client visit
+E0786,EMP024,Ajay,Finance,Chennai,equipment,9625,2026-02-13,2026-03-09,no,no,Office equipment purchase
+E0353,EMP009,Divya,Finance,Jaipur,hotel,3943,2026-05-01,2026-05-25,no,no,Hotel stay for client visit
+E0909,EMP001,Ravi,Sales,Pune,hotel,2995,2026-01-26,2026-02-14,no,no,Hotel stay for client visit
+E0539,EMP014,Manoj,Finance,Pune,meals,1364,2026-04-03,2026-04-28,no,no,Meals during business travel
+E0347,EMP007,Meera,Engineering,Guntur,equipment,5727,2026-09-22,2026-10-05,no,no,Office equipment purchase
+E0999,EMP007,Meera,Engineering,Bengaluru,hotel,2491,2026-05-15,2026-05-31,no,no,Hotel stay for client visit
+E0484,EMP008,Vikram,HR,Pune,equipment,16140,2026-07-31,2026-08-21,yes,no,Office equipment purchase
+E0661,EMP021,Swathi,Sales,Hyderabad,local_travel,634,2026-05-08,2026-05-10,no,no,Cab for client meeting
+E0034,EMP003,Arjun,HR,Mumbai,hotel,3875,2026-01-21,2026-02-01,no,no,Hotel stay for client visit
+E0032,EMP008,Vikram,HR,Kolkata,equipment,4965,2026-04-30,2026-05-03,no,no,Office equipment purchase
+E0232,EMP022,Naveen,Engineering,Bengaluru,meals,1359,2026-07-29,2026-08-01,no,no,Meals during business travel
+E0752,EMP003,Arjun,HR,Vijayawada,equipment,14219,2026-07-02,2026-07-10,yes,no,Office equipment purchase
+E0193,EMP026,Mohan,Sales,Hyderabad,meals,1186,2026-06-05,2026-06-29,no,no,Meals during business travel
+E0514,EMP003,Arjun,HR,Pune,flight,17810,2026-07-30,2026-08-16,no,no,Economy flight for project work
+E0004,EMP015,Lakshmi,Marketing,Pune,equipment,8223,2026-05-27,2026-05-28,no,no,Office equipment purchase
+E0205,EMP029,Sunita,Finance,Guntur,hotel,4230,2026-07-07,2026-07-09,no,no,Hotel stay for client visit
+E0434,EMP005,Kiran,Marketing,Delhi,hotel,6295,2026-05-08,2026-05-15,no,no,Hotel stay for client visit
+E0807,EMP006,Anil,Sales,Bengaluru,equipment,2832,2026-04-07,2026-04-24,no,no,Office equipment purchase
+E0983,EMP026,Mohan,Sales,Hyderabad,equipment,43080,2026-02-05,2026-02-26,yes,no,Office equipment purchase
+E0110,EMP010,Rahul,Marketing,Delhi,equipment,6366,2026-07-16,2026-07-29,no,no,Office equipment purchase
+E0941,EMP028,Rohit,HR,Chennai,local_travel,539,2026-06-15,2026-06-16,no,no,Cab for client meeting
+E0078,EMP022,Naveen,Engineering,Vijayawada,local_travel,733,2026-07-30,2026-08-22,no,no,Cab for client meeting
+E0085,EMP016,Harish,Sales,Mumbai,hotel,4005,2026-02-11,2026-02-26,no,no,Hotel stay for client visit
+E0589,EMP026,Mohan,Sales,Mumbai,equipment,13533,2026-07-07,2026-07-23,yes,no,Office equipment purchase
+E0083,EMP022,Naveen,Engineering,Hyderabad,hotel,4111,2026-06-25,2026-06-28,no,no,Hotel stay for client visit
+E0255,EMP028,Rohit,HR,Delhi,local_travel,1420,2026-02-20,2026-03-12,no,no,Cab for client meeting
+E0923,EMP017,Anita,Engineering,Delhi,local_travel,297,2026-01-27,2026-02-01,no,no,Cab for client meeting
+E0409,EMP021,Swathi,Sales,Mumbai,flight,14285,2026-09-30,2026-10-11,no,no,Economy flight for project work
+E0654,EMP021,Swathi,Sales,Kolkata,hotel,2541,2026-04-03,2026-04-23,no,no,Hotel stay for client visit
+E0522,EMP006,Anil,Sales,Bengaluru,meals,818,2026-05-25,2026-05-28,no,no,Meals during business travel
+E0919,EMP029,Sunita,Finance,Pune,equipment,7079,2026-01-14,2026-02-03,no,no,Office equipment purchase
+E0437,EMP013,Neha,HR,Mumbai,hotel,2765,2026-07-17,2026-08-04,no,no,Hotel stay for client visit
+E0006,EMP013,Neha,HR,Delhi,local_travel,289,2026-02-23,2026-03-07,no,no,Cab for client meeting
+E0405,EMP027,Kavya,Engineering,Hyderabad,equipment,8673,2026-06-17,2026-07-06,no,no,Office equipment purchase
+E0468,EMP028,Rohit,HR,Delhi,local_travel,1777,2026-09-17,2026-09-22,no,no,Cab for client meeting
+E0098,EMP029,Sunita,Finance,Pune,local_travel,1847,2026-08-07,2026-08-25,no,no,Cab for client meeting
+E0560,EMP003,Arjun,HR,Mumbai,equipment,14137,2026-08-31,2026-09-10,yes,no,Office equipment purchase
+E0360,EMP009,Divya,Finance,Chennai,flight,11077,2026-04-30,2026-05-10,no,no,Economy flight for project work
+E0873,EMP020,Varun,Marketing,Pune,local_travel,1392,2026-07-31,2026-08-03,no,no,Cab for client meeting
+E0267,EMP006,Anil,Sales,Guntur,hotel,3265,2026-04-24,2026-05-05,no,no,Hotel stay for client visit
+E0678,EMP001,Ravi,Sales,Kolkata,flight,15560,2026-04-17,2026-05-11,no,no,Economy flight for project work
+E0383,EMP023,Geeta,HR,Vijayawada,flight,13190,2026-03-06,2026-03-27,no,no,Economy flight for project work
+E0694,EMP012,Suresh,Engineering,Vijayawada,local_travel,513,2026-06-05,2026-06-11,no,no,Cab for client meeting
+E0412,EMP018,Sanjay,HR,Kolkata,meals,318,2026-08-04,2026-08-18,no,no,Meals during business travel
+E0886,EMP026,Mohan,Sales,Vijayawada,flight,10442,2026-02-19,2026-03-06,no,no,Economy flight for project work
+E0119,EMP016,Harish,Sales,Guntur,flight,8958,2026-04-23,2026-05-05,no,no,Economy flight for project work
+E0431,EMP016,Harish,Sales,Kolkata,equipment,22603,2026-01-13,2026-01-14,yes,no,Office equipment purchase
+E0251,EMP016,Harish,Sales,Bengaluru,hotel,7144,2026-06-19,2026-07-10,no,no,Hotel stay for client visit
+E0343,EMP024,Ajay,Finance,Bengaluru,flight,11666,2026-07-30,2026-08-11,no,no,Economy flight for project work
+E0010,EMP022,Naveen,Engineering,Delhi,meals,293,2026-05-01,2026-05-26,no,no,Meals during business travel
+E0197,EMP027,Kavya,Engineering,Jaipur,local_travel,880,2026-07-14,2026-07-18,no,no,Cab for client meeting
+E0880,EMP020,Varun,Marketing,Delhi,hotel,4150,2026-03-25,2026-03-28,no,no,Hotel stay for client visit
+E0082,EMP016,Harish,Sales,Chennai,flight,19750,2026-04-01,2026-04-23,no,no,Economy flight for project work
+E0912,EMP018,Sanjay,HR,Bengaluru,local_travel,1536,2026-03-10,2026-03-26,no,no,Cab for client meeting
+E0479,EMP007,Meera,Engineering,Kolkata,local_travel,1706,2026-09-28,2026-10-14,no,no,Cab for client meeting
+E0697,EMP003,Arjun,HR,Kolkata,equipment,5887,2026-09-23,2026-09-26,no,no,Office equipment purchase
+E0240,EMP004,Sneha,Finance,Hyderabad,local_travel,771,2026-01-08,2026-01-24,no,no,Cab for client meeting
+E0293,EMP024,Ajay,Finance,Guntur,hotel,2987,2026-02-27,2026-03-24,no,no,Hotel stay for client visit
+E0212,EMP009,Divya,Finance,Mumbai,local_travel,456,2026-03-10,2026-04-03,no,no,Cab for client meeting
+E0722,EMP004,Sneha,Finance,Kolkata,local_travel,333,2026-04-28,2026-04-29,no,no,Cab for client meeting
+E0362,EMP024,Ajay,Finance,Vijayawada,local_travel,1728,2026-05-25,2026-06-04,no,no,Cab for client meeting
+E0452,EMP025,Rekha,Marketing,Kolkata,local_travel,837,2026-02-26,2026-03-03,no,no,Cab for client meeting
+E0228,EMP028,Rohit,HR,Kolkata,meals,659,2026-07-03,2026-07-21,no,no,Meals during business travel
+E1002,EMP022,Naveen,Engineering,Delhi,meals,993,2026-06-18,2026-07-05,no,no,Meals during business travel
+E0363,EMP018,Sanjay,HR,Jaipur,hotel,4771,2026-06-30,2026-07-25,no,no,Hotel stay for client visit
+E0801,EMP017,Anita,Engineering,Jaipur,flight,3216,2026-03-17,2026-04-01,no,no,Economy flight for project work
+E0658,EMP001,Ravi,Sales,Jaipur,flight,6352,2026-09-23,2026-10-15,no,no,Economy flight for project work
+E0708,EMP003,Arjun,HR,Kolkata,flight,4506,2026-05-18,2026-06-08,no,no,Economy flight for project work
+E0645,EMP017,Anita,Engineering,Guntur,equipment,2841,2026-03-27,2026-03-30,no,no,Office equipment purchase
+E0582,EMP029,Sunita,Finance,Bengaluru,flight,6013,2026-06-23,2026-06-27,no,no,Economy flight for project work
+E0937,EMP025,Rekha,Marketing,Guntur,local_travel,944,2026-08-13,2026-09-06,no,no,Cab for client meeting
+E0371,EMP018,Sanjay,HR,Jaipur,hotel,2951,2026-08-06,2026-08-12,no,no,Hotel stay for client visit
+E0008,EMP030,Tarun,Marketing,Vijayawada,flight,7090,2026-07-17,2026-07-20,no,no,Economy flight for project work
+E0156,EMP025,Rekha,Marketing,Guntur,local_travel,337,2026-07-30,2026-08-16,no,no,Cab for client meeting
+E0544,EMP030,Tarun,Marketing,Delhi,local_travel,1147,2026-03-25,2026-04-12,no,no,Cab for client meeting
+E0443,EMP006,Anil,Sales,Delhi,flight,12806,2026-05-08,2026-05-27,no,no,Economy flight for project work
+E0821,EMP014,Manoj,Finance,Chennai,flight,13351,2026-07-09,2026-07-13,no,no,Economy flight for project work
+E0399,EMP010,Rahul,Marketing,Mumbai,meals,246,2026-08-10,2026-08-28,no,no,Meals during business travel
+E0959,EMP017,Anita,Engineering,Jaipur,hotel,8014,2026-05-11,2026-05-19,no,no,Hotel stay for client visit
+E0569,EMP003,Arjun,HR,Kolkata,local_travel,1631,2026-02-12,2026-03-03,no,no,Cab for client meeting
+E0592,EMP016,Harish,Sales,Mumbai,local_travel,1756,2026-07-07,2026-08-01,no,no,Cab for client meeting
+E0581,EMP001,Ravi,Sales,Hyderabad,equipment,3457,2026-04-16,2026-05-07,no,no,Office equipment purchase
+E0939,EMP015,Lakshmi,Marketing,Hyderabad,equipment,12796,2026-07-27,2026-07-28,yes,no,Office equipment purchase
+E0696,EMP001,Ravi,Sales,Guntur,flight,10684,2026-02-19,2026-02-23,no,no,Economy flight for project work
+E0867,EMP007,Meera,Engineering,Bengaluru,hotel,2491,2026-05-15,2026-05-31,no,no,Hotel stay for client visit
+E0533,EMP025,Rekha,Marketing,Delhi,hotel,3146,2026-03-09,2026-03-28,no,no,Hotel stay for client visit
+E0586,EMP020,Varun,Marketing,Bengaluru,flight,4135,2026-06-05,2026-06-21,no,no,Economy flight for project work
+E0712,EMP027,Kavya,Engineering,Pune,local_travel,404,2026-03-26,2026-04-12,no,no,Cab for client meeting
+E0451,EMP004,Sneha,Finance,Guntur,flight,14819,2026-02-20,2026-02-21,no,no,Economy flight for project work
+E0856,EMP022,Naveen,Engineering,Pune,local_travel,1862,2026-08-27,2026-08-31,no,no,Cab for client meeting
+E0229,EMP009,Divya,Finance,Delhi,local_travel,1661,2026-04-30,2026-05-14,no,no,Cab for client meeting
+E0591,EMP011,Pooja,Sales,Bengaluru,local_travel,153,2026-04-27,2026-04-28,no,no,Cab for client meeting
+E0733,EMP027,Kavya,Engineering,Vijayawada,equipment,10794,2026-04-17,2026-04-24,yes,no,Office equipment purchase
+E0213,EMP024,Ajay,Finance,Vijayawada,flight,6724,2026-02-06,2026-02-22,no,no,Economy flight for project work
+E0080,EMP010,Rahul,Marketing,Mumbai,equipment,10957,2026-04-22,2026-05-06,yes,no,Office equipment purchase
+E0149,EMP001,Ravi,Sales,Jaipur,local_travel,612,2026-02-20,2026-02-28,no,no,Cab for client meeting
+E0303,EMP003,Arjun,HR,Guntur,local_travel,310,2026-06-05,2026-06-15,no,no,Cab for client meeting
+E0916,EMP015,Lakshmi,Marketing,Guntur,local_travel,1599,2026-05-25,2026-06-14,no,no,Cab for client meeting
+E0329,EMP002,Priya,Engineering,Mumbai,hotel,2665,2026-05-20,2026-06-10,no,no,Hotel stay for client visit
+E0928,EMP024,Ajay,Finance,Guntur,hotel,4285,2026-08-05,2026-08-17,no,no,Hotel stay for client visit
+E0345,EMP013,Neha,HR,Hyderabad,equipment,3409,2026-05-28,2026-06-17,no,no,Office equipment purchase
+E0546,EMP008,Vikram,HR,Chennai,flight,4897,2026-02-18,2026-03-04,no,no,Economy flight for project work
+E0507,EMP021,Swathi,Sales,Guntur,equipment,20997,2026-08-12,2026-08-18,yes,no,Office equipment purchase
+E0134,EMP026,Mohan,Sales,Bengaluru,hotel,3222,2026-06-09,2026-06-12,no,no,Hotel stay for client visit
+E0553,EMP002,Priya,Engineering,Vijayawada,flight,14800,2026-09-17,2026-10-06,no,no,Economy flight for project work
+E0312,EMP004,Sneha,Finance,Pune,equipment,19404,2026-05-19,2026-06-13,yes,no,Office equipment purchase
+E0998,EMP016,Harish,Sales,Guntur,local_travel,1031,2026-01-06,2026-01-31,no,no,Cab for client meeting
+E0568,EMP030,Tarun,Marketing,Delhi,local_travel,189,2026-09-28,2026-10-12,no,no,Cab for client meeting
+E0001,EMP008,Vikram,HR,Mumbai,hotel,4253,2026-04-29,2026-05-04,no,no,Hotel stay for client visit
+E0317,EMP026,Mohan,Sales,Bengaluru,meals,684,2026-09-14,2026-09-15,no,no,Meals during business travel
+E0711,EMP022,Naveen,Engineering,Delhi,equipment,15183,2026-05-12,2026-05-28,yes,no,Office equipment purchase
+E0550,EMP005,Kiran,Marketing,Bengaluru,local_travel,861,2026-05-22,2026-06-15,no,no,Cab for client meeting
+E0618,EMP006,Anil,Sales,Pune,hotel,4677,2026-03-26,2026-03-28,no,no,Hotel stay for client visit
+E0535,EMP018,Sanjay,HR,Delhi,local_travel,608,2026-06-08,2026-06-15,no,no,Cab for client meeting
+E0480,EMP015,Lakshmi,Marketing,Kolkata,local_travel,299,2026-08-24,2026-09-04,no,no,Cab for client meeting
+E0778,EMP021,Swathi,Sales,Bengaluru,local_travel,1474,2026-05-05,2026-05-09,no,no,Cab for client meeting
+E0173,EMP026,Mohan,Sales,Delhi,meals,1161,2026-05-20,2026-05-31,no,no,Meals during business travel
+E0126,EMP004,Sneha,Finance,Hyderabad,local_travel,572,2026-04-13,2026-04-24,no,no,Cab for client meeting
+E0425,EMP008,Vikram,HR,Chennai,meals,875,2026-09-17,2026-10-05,no,no,Meals during business travel
+E0423,EMP024,Ajay,Finance,Mumbai,flight,10250,2026-03-20,2026-03-21,no,no,Economy flight for project work
+E0555,EMP001,Ravi,Sales,Chennai,hotel,6168,2026-01-27,2026-01-28,no,no,Hotel stay for client visit
+E0908,EMP006,Anil,Sales,Guntur,flight,3493,2026-05-26,2026-06-14,no,no,Economy flight for project work
+E0091,EMP025,Rekha,Marketing,Kolkata,flight,11493,2026-05-11,2026-06-01,no,no,Economy flight for project work
+E0944,EMP008,Vikram,HR,Jaipur,local_travel,611,2026-07-28,2026-08-16,no,no,Cab for client meeting
+E0182,EMP026,Mohan,Sales,Mumbai,local_travel,1940,2026-08-31,2026-09-10,no,no,Cab for client meeting
+E0275,EMP006,Anil,Sales,Vijayawada,flight,16718,2026-04-17,2026-05-07,no,no,Economy flight for project work
+E0900,EMP003,Arjun,HR,Mumbai,flight,13821,2026-03-20,2026-03-22,no,no,Economy flight for project work
+E0070,EMP011,Pooja,Sales,Chennai,hotel,5264,2026-05-27,2026-05-30,no,no,Hotel stay for client visit
+E0292,EMP024,Ajay,Finance,Guntur,flight,11311,2026-01-13,2026-01-25,no,no,Economy flight for project work
+E0132,EMP002,Priya,Engineering,Guntur,flight,9041,2026-05-14,2026-05-30,no,no,Economy flight for project work
+E0301,EMP026,Mohan,Sales,Guntur,flight,11739,2026-02-16,2026-03-12,no,no,Economy flight for project work
+E0584,EMP013,Neha,HR,Kolkata,flight,3966,2026-08-11,2026-08-17,no,no,Economy flight for project work
+E0327,EMP021,Swathi,Sales,Delhi,equipment,17468,2026-04-01,2026-04-20,yes,no,Office equipment purchase
+E0145,EMP026,Mohan,Sales,Mumbai,hotel,3359,2026-06-11,2026-07-01,no,no,Hotel stay for client visit
+E0426,EMP027,Kavya,Engineering,Hyderabad,local_travel,1663,2026-08-28,2026-09-03,no,no,Cab for client meeting
+E0585,EMP006,Anil,Sales,Chennai,local_travel,1960,2026-05-25,2026-06-03,no,no,Cab for client meeting
+E0136,EMP025,Rekha,Marketing,Jaipur,equipment,8395,2026-09-29,2026-10-12,no,no,Office equipment purchase
+E0667,EMP025,Rekha,Marketing,Hyderabad,meals,1344,2026-04-08,2026-04-30,no,no,Meals during business travel
+E0165,EMP025,Rekha,Marketing,Delhi,meals,765,2026-08-05,2026-08-16,no,no,Meals during business travel
+E0029,EMP005,Kiran,Marketing,Delhi,flight,7120,2026-03-30,2026-04-08,no,no,Economy flight for project work
+E0935,EMP022,Naveen,Engineering,Vijayawada,flight,14059,2026-03-26,2026-04-13,no,no,Economy flight for project work
+E0194,EMP003,Arjun,HR,Delhi,local_travel,1059,2026-03-18,2026-04-12,no,no,Cab for client meeting
+E0994,EMP004,Sneha,Finance,Bengaluru,meals,952,2026-04-11,2026-04-16,no,no,
+E0750,EMP003,Arjun,HR,Vijayawada,equipment,12733,2026-06-16,2026-07-03,yes,no,Office equipment purchase
+E0170,EMP016,Harish,Sales,Pune,flight,7984,2026-01-23,2026-01-28,no,no,Economy flight for project work
+E0491,EMP019,Deepa,Finance,Hyderabad,meals,1458,2026-02-17,2026-03-11,no,no,Meals during business travel
+E0141,EMP010,Rahul,Marketing,Jaipur,flight,18398,2026-01-21,2026-01-29,no,no,Economy flight for project work
+E0174,EMP003,Arjun,HR,Pune,equipment,22293,2026-06-22,2026-07-14,yes,no,Office equipment purchase
+E0007,EMP026,Mohan,Sales,Jaipur,local_travel,641,2026-01-27,2026-02-20,no,no,Cab for client meeting
+E0803,EMP012,Suresh,Engineering,Bengaluru,meals,522,2026-03-06,2026-03-28,no,no,Meals during business travel
+E0636,EMP005,Kiran,Marketing,Pune,hotel,2612,2026-02-25,2026-03-01,no,no,Hotel stay for client visit
+E0074,EMP017,Anita,Engineering,Pune,local_travel,1341,2026-03-05,2026-03-18,no,no,Cab for client meeting
+E0688,EMP023,Geeta,HR,Mumbai,hotel,2395,2026-03-05,2026-03-19,no,no,Hotel stay for client visit
+E0980,EMP010,Rahul,Marketing,Pune,equipment,18674,2026-06-24,2026-07-10,no,no,Office equipment purchase
+E0239,EMP025,Rekha,Marketing,Hyderabad,meals,632,2026-03-16,2026-04-10,no,no,Meals during business travel
+E0146,EMP004,Sneha,Finance,Hyderabad,equipment,15390,2026-09-01,2026-09-24,yes,no,Office equipment purchase
+E0797,EMP002,Priya,Engineering,Kolkata,flight,4521,2026-06-19,2026-06-23,no,no,Economy flight for project work
+E0235,EMP002,Priya,Engineering,Bengaluru,meals,1465,2026-08-19,2026-09-10,no,no,Meals during business travel
+E0221,EMP015,Lakshmi,Marketing,Chennai,equipment,15092,2026-05-01,2026-05-15,yes,no,Office equipment purchase
+E0478,EMP005,Kiran,Marketing,Delhi,hotel,7981,2026-07-02,2026-07-12,no,no,Hotel stay for client visit
+E0837,EMP030,Tarun,Marketing,Hyderabad,equipment,19321,2026-07-02,2026-07-14,yes,no,Office equipment purchase
+E0133,EMP016,Harish,Sales,Delhi,hotel,5282,2026-02-11,2026-03-02,no,no,Hotel stay for client visit
+E0995,EMP020,Varun,Marketing,Chennai,meals,353,2026-05-03,2026-05-11,no,no,
+E0842,EMP025,Rekha,Marketing,Pune,flight,18847,2026-08-27,2026-09-18,no,no,Economy flight for project work
+E0186,EMP010,Rahul,Marketing,Guntur,equipment,19835,2026-06-05,2026-06-06,yes,no,Office equipment purchase
+E0042,EMP030,Tarun,Marketing,Mumbai,equipment,4056,2026-05-06,2026-05-12,no,no,Office equipment purchase
+E0996,EMP023,Geeta,HR,Kolkata,meals,353,2026-02-14,2026-03-11,no,no,
+E0109,EMP025,Rekha,Marketing,Kolkata,meals,724,2026-03-31,2026-04-20,no,no,Meals during business travel
+E0870,EMP020,Varun,Marketing,Guntur,hotel,4783,2026-04-16,2026-05-05,no,no,Hotel stay for client visit
+E0057,EMP004,Sneha,Finance,Delhi,local_travel,1922,2026-03-25,2026-04-03,no,no,Cab for client meeting
+E0531,EMP024,Ajay,Finance,Kolkata,meals,919,2026-04-24,2026-05-15,no,no,Meals during business travel
+E0871,EMP025,Rekha,Marketing,Vijayawada,equipment,6719,2026-09-23,2026-10-09,no,no,Office equipment purchase
+E0604,EMP026,Mohan,Sales,Bengaluru,meals,1094,2026-09-11,2026-10-02,no,no,Meals during business travel
+E0865,EMP005,Kiran,Marketing,Pune,meals,1223,2026-06-15,2026-07-01,no,no,Meals during business travel
+E0025,EMP028,Rohit,HR,Vijayawada,meals,417,2026-09-21,2026-10-11,no,no,Meals during business travel
+E0651,EMP012,Suresh,Engineering,Jaipur,flight,14460,2026-02-20,2026-03-02,no,no,Economy flight for project work
+E0449,EMP023,Geeta,HR,Hyderabad,equipment,9075,2026-02-11,2026-02-14,no,no,Office equipment purchase
+E0534,EMP011,Pooja,Sales,Guntur,flight,17070,2026-03-17,2026-03-25,no,no,Economy flight for project work
+E0623,EMP006,Anil,Sales,Mumbai,hotel,3695,2026-06-03,2026-06-06,no,no,Hotel stay for client visit
+E0753,EMP012,Suresh,Engineering,Guntur,meals,878,2026-06-04,2026-06-11,no,no,Meals during business travel
+E0931,EMP007,Meera,Engineering,Vijayawada,meals,989,2026-04-13,2026-04-30,no,no,Meals during business travel
+E0339,EMP029,Sunita,Finance,Kolkata,equipment,17343,2026-06-11,2026-06-27,yes,no,Office equipment purchase
+E0052,EMP030,Tarun,Marketing,Kolkata,local_travel,747,2026-02-11,2026-02-12,no,no,Cab for client meeting
+E0668,EMP012,Suresh,Engineering,Delhi,local_travel,555,2026-04-29,2026-05-23,no,no,Cab for client meeting
+E0519,EMP028,Rohit,HR,Bengaluru,equipment,19551,2026-09-10,2026-09-21,yes,no,Office equipment purchase
+E0925,EMP021,Swathi,Sales,Mumbai,hotel,6677,2026-07-22,2026-08-13,no,no,Hotel stay for client visit
+E0637,EMP028,Rohit,HR,Delhi,equipment,10374,2026-06-30,2026-07-14,yes,no,Office equipment purchase
+E0265,EMP018,Sanjay,HR,Delhi,equipment,11144,2026-07-16,2026-08-06,yes,no,Office equipment purchase
+E0540,EMP019,Deepa,Finance,Delhi,flight,3546,2026-01-12,2026-01-21,no,no,Economy flight for project work
+E0715,EMP003,Arjun,HR,Pune,flight,10700,2026-08-28,2026-09-12,no,no,Economy flight for project work
+E0957,EMP018,Sanjay,HR,Bengaluru,hotel,9970,2026-04-16,2026-05-02,no,no,Hotel stay for client visit
+E0951,EMP024,Ajay,Finance,Mumbai,hotel,10760,2026-08-21,2026-09-15,no,no,Hotel stay for client visit
+E0878,EMP006,Anil,Sales,Delhi,local_travel,531,2026-07-27,2026-07-31,no,no,Cab for client meeting
+E0450,EMP023,Geeta,HR,Bengaluru,local_travel,878,2026-03-24,2026-04-17,no,no,Cab for client meeting
+E0019,EMP005,Kiran,Marketing,Guntur,flight,10186,2026-09-22,2026-10-08,no,no,Economy flight for project work
+E0896,EMP001,Ravi,Sales,Mumbai,meals,1295,2026-04-10,2026-04-14,no,no,Meals during business travel
+E0486,EMP019,Deepa,Finance,Chennai,equipment,15731,2026-08-12,2026-08-25,yes,no,Office equipment purchase
+E0571,EMP011,Pooja,Sales,Hyderabad,local_travel,1842,2026-06-16,2026-07-01,no,no,Cab for client meeting
+E1003,EMP010,Rahul,Marketing,Vijayawada,meals,570,2026-02-23,2026-03-11,no,no,Meals during business travel
+E0368,EMP022,Naveen,Engineering,Kolkata,local_travel,305,2026-03-16,2026-03-17,no,no,Cab for client meeting
+E0084,EMP026,Mohan,Sales,Hyderabad,meals,660,2026-04-16,2026-04-21,no,no,Meals during business travel
+E0062,EMP002,Priya,Engineering,Bengaluru,hotel,6469,2026-07-13,2026-08-01,no,no,Hotel stay for client visit
+E0440,EMP009,Divya,Finance,Jaipur,meals,1173,2026-01-28,2026-01-31,no,no,Meals during business travel
+E0273,EMP029,Sunita,Finance,Hyderabad,meals,1160,2026-04-14,2026-04-26,no,no,Meals during business travel
+E0286,EMP003,Arjun,HR,Jaipur,flight,17978,2026-03-02,2026-03-18,no,no,Economy flight for project work
+E0361,EMP023,Geeta,HR,Chennai,local_travel,1513,2026-06-16,2026-07-02,no,no,Cab for client meeting
+E0355,EMP027,Kavya,Engineering,Pune,equipment,5842,2026-01-21,2026-02-09,no,no,Office equipment purchase
+E0991,EMP006,Anil,Sales,Delhi,meals,1456,2026-06-16,2026-08-15,no,no,Meals during business travel
+E0279,EMP027,Kavya,Engineering,Delhi,flight,10275,2026-07-02,2026-07-03,no,no,Economy flight for project work
+E0013,EMP022,Naveen,Engineering,Guntur,local_travel,529,2026-05-21,2026-06-13,no,no,Cab for client meeting
+E0183,EMP015,Lakshmi,Marketing,Bengaluru,equipment,3420,2026-06-30,2026-07-19,no,no,Office equipment purchase
+E0369,EMP021,Swathi,Sales,Bengaluru,equipment,14333,2026-04-17,2026-05-12,yes,no,Office equipment purchase
+E0495,EMP006,Anil,Sales,Bengaluru,equipment,19183,2026-06-01,2026-06-06,yes,no,Office equipment purchase
+E0800,EMP012,Suresh,Engineering,Vijayawada,meals,1031,2026-06-30,2026-07-16,no,no,Meals during business travel
+E0224,EMP014,Manoj,Finance,Delhi,hotel,2763,2026-02-23,2026-03-19,no,no,Hotel stay for client visit
+E0576,EMP017,Anita,Engineering,Guntur,meals,1011,2026-01-30,2026-02-21,no,no,Meals during business travel
+E0704,EMP004,Sneha,Finance,Pune,flight,8465,2026-03-13,2026-04-05,no,no,Economy flight for project work
+E0588,EMP007,Meera,Engineering,Bengaluru,flight,16737,2026-05-12,2026-06-02,no,no,Economy flight for project work
+E0548,EMP023,Geeta,HR,Delhi,meals,225,2026-03-16,2026-04-08,no,no,Meals during business travel
+E0676,EMP025,Rekha,Marketing,Chennai,local_travel,1658,2026-04-01,2026-04-20,no,no,Cab for client meeting
+E0756,EMP018,Sanjay,HR,Pune,hotel,3050,2026-05-29,2026-05-30,no,no,Hotel stay for client visit
+E0177,EMP025,Rekha,Marketing,Pune,hotel,2403,2026-02-25,2026-03-12,no,no,Hotel stay for client visit
+E0670,EMP015,Lakshmi,Marketing,Jaipur,local_travel,702,2026-03-06,2026-03-22,no,no,Cab for client meeting
+E0632,EMP022,Naveen,Engineering,Vijayawada,equipment,19726,2026-04-03,2026-04-09,yes,no,Office equipment purchase
+E0590,EMP030,Tarun,Marketing,Kolkata,equipment,12273,2026-06-18,2026-07-01,yes,no,Office equipment purchase
+E0523,EMP012,Suresh,Engineering,Hyderabad,local_travel,268,2026-03-30,2026-04-01,no,no,Cab for client meeting
+E0394,EMP002,Priya,Engineering,Jaipur,meals,349,2026-06-30,2026-07-23,no,no,Meals during business travel
+E0164,EMP013,Neha,HR,Vijayawada,flight,7739,2026-09-22,2026-10-16,no,no,Economy flight for project work
+E0249,EMP012,Suresh,Engineering,Chennai,equipment,12448,2026-05-05,2026-05-09,yes,no,Office equipment purchase
+E0639,EMP005,Kiran,Marketing,Hyderabad,meals,1025,2026-07-29,2026-07-31,no,no,Meals during business travel
+E0890,EMP026,Mohan,Sales,Hyderabad,flight,10576,2026-01-08,2026-01-26,no,no,Economy flight for project work
+E0674,EMP003,Arjun,HR,Bengaluru,local_travel,1695,2026-09-11,2026-09-22,no,no,Cab for client meeting
+E0376,EMP024,Ajay,Finance,Bengaluru,local_travel,128,2026-06-26,2026-07-06,no,no,Cab for client meeting
+E0413,EMP013,Neha,HR,Vijayawada,equipment,5393,2026-05-15,2026-05-22,no,no,Office equipment purchase
+E0075,EMP002,Priya,Engineering,Chennai,equipment,9346,2026-01-05,2026-01-22,no,no,Office equipment purchase
+E0114,EMP014,Manoj,Finance,Mumbai,local_travel,1839,2026-08-14,2026-08-26,no,no,Cab for client meeting
+E0573,EMP011,Pooja,Sales,Kolkata,meals,1154,2026-07-07,2026-08-01,no,no,Meals during business travel
+E0644,EMP024,Ajay,Finance,Chennai,flight,16342,2026-09-10,2026-10-05,no,no,Economy flight for project work
+E0391,EMP017,Anita,Engineering,Kolkata,hotel,2540,2026-08-05,2026-08-20,no,no,Hotel stay for client visit
+E0105,EMP009,Divya,Finance,Hyderabad,flight,16813,2026-09-02,2026-09-03,no,no,Economy flight for project work
+E0115,EMP006,Anil,Sales,Bengaluru,flight,17270,2026-09-29,2026-10-20,no,no,Economy flight for project work
+E0418,EMP030,Tarun,Marketing,Mumbai,local_travel,533,2026-03-06,2026-03-30,no,no,Cab for client meeting
+E0713,EMP003,Arjun,HR,Kolkata,flight,8419,2026-06-18,2026-06-26,no,no,Economy flight for project work
+E0458,EMP006,Anil,Sales,Bengaluru,flight,5073,2026-05-26,2026-06-09,no,no,Economy flight for project work
+E0410,EMP010,Rahul,Marketing,Pune,flight,7889,2026-07-16,2026-07-22,no,no,Economy flight for project work
+E0093,EMP008,Vikram,HR,Delhi,flight,12362,2026-06-25,2026-07-06,no,no,Economy flight for project work
+E0954,EMP019,Deepa,Finance,Delhi,hotel,9950,2026-01-30,2026-02-17,no,no,Hotel stay for client visit
+E0090,EMP014,Manoj,Finance,Jaipur,flight,19540,2026-08-21,2026-08-27,no,no,Economy flight for project work
+E0337,EMP020,Varun,Marketing,Pune,local_travel,1869,2026-08-07,2026-08-15,no,no,Cab for client meeting
+E0993,EMP029,Sunita,Finance,Mumbai,meals,950,2026-03-20,2026-05-16,no,no,Meals during business travel
+E0926,EMP002,Priya,Engineering,Vijayawada,flight,11386,2026-04-28,2026-05-18,no,no,Economy flight for project work
+E0938,EMP019,Deepa,Finance,Jaipur,local_travel,592,2026-04-24,2026-05-07,no,no,Cab for client meeting
+E0901,EMP018,Sanjay,HR,Pune,local_travel,246,2026-09-02,2026-09-08,no,no,Cab for client meeting
+E0598,EMP010,Rahul,Marketing,Kolkata,meals,1310,2026-02-20,2026-02-22,no,no,Meals during business travel
+E0616,EMP024,Ajay,Finance,Pune,meals,529,2026-02-12,2026-03-02,no,no,Meals during business travel
+E0095,EMP014,Manoj,Finance,Chennai,meals,331,2026-06-23,2026-07-11,no,no,Meals during business travel
+E0012,EMP027,Kavya,Engineering,Kolkata,local_travel,1401,2026-07-10,2026-07-16,no,no,Cab for client meeting
+E0397,EMP003,Arjun,HR,Pune,flight,15309,2026-07-02,2026-07-06,no,no,Economy flight for project work
+E0536,EMP007,Meera,Engineering,Jaipur,equipment,17696,2026-07-24,2026-08-03,yes,no,Office equipment purchase
+E0044,EMP013,Neha,HR,Pune,meals,204,2026-05-20,2026-06-04,no,no,Meals during business travel
+E0043,EMP007,Meera,Engineering,Kolkata,flight,18773,2026-07-29,2026-07-31,no,no,Economy flight for project work
+E0330,EMP020,Varun,Marketing,Jaipur,meals,1053,2026-01-20,2026-02-05,no,no,Meals during business travel
+E0168,EMP008,Vikram,HR,Chennai,local_travel,1528,2026-07-20,2026-07-28,no,no,Cab for client meeting
+E0500,EMP009,Divya,Finance,Hyderabad,meals,266,2026-04-30,2026-05-18,no,no,Meals during business travel
+E0881,EMP008,Vikram,HR,Hyderabad,flight,10515,2026-08-19,2026-09-09,no,no,Economy flight for project work
+E0602,EMP003,Arjun,HR,Vijayawada,hotel,3494,2026-07-15,2026-08-07,no,no,Hotel stay for client visit
+E0761,EMP018,Sanjay,HR,Delhi,flight,9736,2026-02-10,2026-03-06,no,no,Economy flight for project work
+E0101,EMP030,Tarun,Marketing,Bengaluru,flight,18315,2026-03-11,2026-03-31,no,no,Economy flight for project work
+E0427,EMP024,Ajay,Finance,Bengaluru,local_travel,386,2026-04-09,2026-04-27,no,no,Cab for client meeting
+E0179,EMP005,Kiran,Marketing,Guntur,local_travel,982,2026-08-03,2026-08-22,no,no,Cab for client meeting
+E0445,EMP002,Priya,Engineering,Vijayawada,hotel,3416,2026-02-24,2026-03-10,no,no,Hotel stay for client visit
+E0417,EMP016,Harish,Sales,Vijayawada,equipment,8111,2026-04-21,2026-05-02,no,no,Office equipment purchase
+E0766,EMP021,Swathi,Sales,Vijayawada,hotel,2024,2026-02-06,2026-03-03,no,no,Hotel stay for client visit
+E0887,EMP009,Divya,Finance,Guntur,local_travel,944,2026-03-25,2026-04-04,no,no,Cab for client meeting
+E0663,EMP009,Divya,Finance,Kolkata,hotel,3210,2026-08-07,2026-08-20,no,no,Hotel stay for client visit
+E0178,EMP002,Priya,Engineering,Hyderabad,meals,259,2026-02-02,2026-02-12,no,no,Meals during business travel
+E0396,EMP006,Anil,Sales,Hyderabad,hotel,3674,2026-07-15,2026-07-28,no,no,Hotel stay for client visit
+E0681,EMP017,Anita,Engineering,Delhi,meals,985,2026-06-10,2026-06-16,no,no,Meals during business travel
+E0798,EMP019,Deepa,Finance,Hyderabad,equipment,9628,2026-07-16,2026-08-06,no,no,Office equipment purchase
+E0965,EMP002,Priya,Engineering,Guntur,meals,2403,2026-05-04,2026-05-11,no,no,Meals during business travel
+E0689,EMP018,Sanjay,HR,Pune,flight,7049,2026-05-14,2026-05-30,no,no,Economy flight for project work
+E0384,EMP008,Vikram,HR,Guntur,local_travel,1358,2026-04-27,2026-05-02,no,no,Cab for client meeting
+E0961,EMP030,Tarun,Marketing,Pune,meals,2903,2026-02-19,2026-02-23,no,no,Meals during business travel
+E0617,EMP020,Varun,Marketing,Guntur,hotel,4433,2026-09-09,2026-10-02,no,no,Hotel stay for client visit
+E0258,EMP026,Mohan,Sales,Kolkata,hotel,2423,2026-06-29,2026-07-22,no,no,Hotel stay for client visit
+E0336,EMP005,Kiran,Marketing,Kolkata,local_travel,607,2026-02-23,2026-02-25,no,no,Cab for client meeting
+E0016,EMP007,Meera,Engineering,Hyderabad,flight,5168,2026-06-15,2026-06-22,no,no,Economy flight for project work
+E0634,EMP018,Sanjay,HR,Delhi,hotel,5179,2026-07-27,2026-08-14,no,no,Hotel stay for client visit
+E0325,EMP009,Divya,Finance,Hyderabad,equipment,3584,2026-04-15,2026-05-06,no,no,Office equipment purchase
+E0763,EMP006,Anil,Sales,Delhi,hotel,2444,2026-05-13,2026-05-31,no,no,Hotel stay for client visit
+E0223,EMP022,Naveen,Engineering,Guntur,local_travel,412,2026-09-04,2026-09-07,no,no,Cab for client meeting
+E0180,EMP003,Arjun,HR,Bengaluru,meals,558,2026-05-08,2026-05-24,no,no,Meals during business travel
+E0988,EMP018,Sanjay,HR,Chennai,meals,974,2026-03-13,2026-04-27,no,no,Meals during business travel
+E0023,EMP011,Pooja,Sales,Hyderabad,equipment,22003,2026-03-03,2026-03-13,yes,no,Office equipment purchase
+E0357,EMP017,Anita,Engineering,Chennai,flight,16447,2026-09-03,2026-09-27,no,no,Economy flight for project work
+E0671,EMP020,Varun,Marketing,Jaipur,hotel,4376,2026-02-10,2026-02-26,no,no,Hotel stay for client visit
+E0866,EMP028,Rohit,HR,Hyderabad,local_travel,1251,2026-01-29,2026-02-11,no,no,Cab for client meeting
+E0341,EMP002,Priya,Engineering,Jaipur,meals,922,2026-01-30,2026-02-09,no,no,Meals during business travel
+E0432,EMP001,Ravi,Sales,Vijayawada,equipment,14478,2026-01-13,2026-01-30,yes,no,Office equipment purchase
+E0830,EMP003,Arjun,HR,Chennai,local_travel,859,2026-07-20,2026-08-02,no,no,Cab for client meeting
+E0838,EMP007,Meera,Engineering,Chennai,local_travel,1341,2026-08-25,2026-09-07,no,no,Cab for client meeting
+E0204,EMP015,Lakshmi,Marketing,Chennai,local_travel,1008,2026-05-05,2026-05-17,no,no,Cab for client meeting
+E0635,EMP015,Lakshmi,Marketing,Hyderabad,local_travel,1164,2026-09-29,2026-10-13,no,no,Cab for client meeting
+E0094,EMP005,Kiran,Marketing,Delhi,equipment,5534,2026-07-20,2026-08-12,no,no,Office equipment purchase
+E0966,EMP025,Rekha,Marketing,Mumbai,meals,1820,2026-02-17,2026-02-21,no,no,Meals during business travel
+E0069,EMP010,Rahul,Marketing,Kolkata,meals,916,2026-05-01,2026-05-09,no,no,Meals during business travel
+E0627,EMP009,Divya,Finance,Kolkata,local_travel,1052,2026-04-30,2026-05-09,no,no,Cab for client meeting
+E0285,EMP004,Sneha,Finance,Chennai,local_travel,716,2026-01-29,2026-02-06,no,no,Cab for client meeting
+E0809,EMP028,Rohit,HR,Jaipur,flight,18447,2026-09-08,2026-09-14,no,no,Economy flight for project work
+E0435,EMP027,Kavya,Engineering,Vijayawada,equipment,9271,2026-05-21,2026-06-03,no,no,Office equipment purchase
+E0154,EMP016,Harish,Sales,Pune,local_travel,1520,2026-06-01,2026-06-23,no,no,Cab for client meeting
+E0076,EMP014,Manoj,Finance,Chennai,equipment,12934,2026-02-09,2026-03-03,yes,no,Office equipment purchase
+E0735,EMP023,Geeta,HR,Vijayawada,meals,1311,2026-06-19,2026-07-12,no,no,Meals during business travel
+E0447,EMP009,Divya,Finance,Mumbai,local_travel,1398,2026-05-01,2026-05-13,no,no,Cab for client meeting
+E0189,EMP022,Naveen,Engineering,Jaipur,meals,713,2026-03-16,2026-04-06,no,no,Meals during business travel
+E0272,EMP015,Lakshmi,Marketing,Guntur,flight,10783,2026-05-04,2026-05-22,no,no,Economy flight for project work
+E0237,EMP010,Rahul,Marketing,Pune,local_travel,327,2026-09-11,2026-09-28,no,no,Cab for client meeting
+E0488,EMP012,Suresh,Engineering,Vijayawada,hotel,2765,2026-04-15,2026-04-30,no,no,Hotel stay for client visit
+E0118,EMP019,Deepa,Finance,Chennai,flight,18227,2026-06-26,2026-06-27,no,no,Economy flight for project work
+E0823,EMP020,Varun,Marketing,Jaipur,flight,14981,2026-05-26,2026-06-17,no,no,Economy flight for project work
+E0513,EMP019,Deepa,Finance,Kolkata,flight,7658,2026-05-22,2026-06-12,no,no,Economy flight for project work
+E0799,EMP017,Anita,Engineering,Guntur,flight,5550,2026-05-13,2026-05-26,no,no,Economy flight for project work
+E0596,EMP026,Mohan,Sales,Jaipur,meals,851,2026-07-07,2026-07-26,no,no,Meals during business travel
+E0127,EMP006,Anil,Sales,Vijayawada,hotel,4826,2026-04-13,2026-04-20,no,no,Hotel stay for client visit
+E0117,EMP011,Pooja,Sales,Jaipur,flight,11794,2026-02-18,2026-02-27,no,no,Economy flight for project work
+E0474,EMP004,Sneha,Finance,Guntur,flight,17105,2026-02-24,2026-03-05,no,no,Economy flight for project work
+E0698,EMP008,Vikram,HR,Hyderabad,hotel,4639,2026-08-26,2026-09-05,no,no,Hotel stay for client visit
+E0058,EMP023,Geeta,HR,Jaipur,local_travel,531,2026-06-29,2026-07-06,no,no,Cab for client meeting
+E0679,EMP011,Pooja,Sales,Mumbai,local_travel,1926,2026-01-14,2026-02-05,no,no,Cab for client meeting
+E0917,EMP017,Anita,Engineering,Bengaluru,equipment,3256,2026-03-25,2026-04-09,no,no,Office equipment purchase
+E0370,EMP021,Swathi,Sales,Guntur,local_travel,684,2026-02-04,2026-03-01,no,no,Cab for client meeting
+E0269,EMP025,Rekha,Marketing,Delhi,local_travel,1139,2026-06-26,2026-07-21,no,no,Cab for client meeting
+E0047,EMP019,Deepa,Finance,Mumbai,local_travel,202,2026-03-26,2026-03-28,no,no,Cab for client meeting
+E0350,EMP006,Anil,Sales,Jaipur,local_travel,752,2026-06-26,2026-07-13,no,no,Cab for client meeting
+E0196,EMP004,Sneha,Finance,Hyderabad,hotel,4197,2026-08-25,2026-09-06,no,no,Hotel stay for client visit
+E1004,EMP023,Geeta,HR,Vijayawada,flight,13190,2026-03-06,2026-03-27,no,no,Economy flight for project work
+E0893,EMP021,Swathi,Sales,Hyderabad,equipment,10328,2026-05-22,2026-06-05,yes,no,Office equipment purchase
+E0741,EMP024,Ajay,Finance,Delhi,flight,10350,2026-07-23,2026-07-31,no,no,Economy flight for project work
+E0264,EMP010,Rahul,Marketing,Bengaluru,equipment,12462,2026-07-24,2026-07-29,yes,no,Office equipment purchase
+E0444,EMP013,Neha,HR,Vijayawada,flight,13870,2026-03-17,2026-04-09,no,no,Economy flight for project work
+E0680,EMP023,Geeta,HR,Chennai,hotel,3853,2026-06-30,2026-07-10,no,no,Hotel stay for client visit
+E0305,EMP020,Varun,Marketing,Mumbai,flight,14552,2026-05-25,2026-06-15,no,no,Economy flight for project work
+E0342,EMP010,Rahul,Marketing,Jaipur,flight,18420,2026-01-09,2026-01-13,no,no,Economy flight for project work
+E0603,EMP011,Pooja,Sales,Jaipur,flight,6310,2026-06-08,2026-06-19,no,no,Economy flight for project work
+E0971,EMP016,Harish,Sales,Mumbai,local_travel,3124,2026-03-18,2026-04-10,no,no,Cab for client meeting
+E0150,EMP025,Rekha,Marketing,Jaipur,equipment,1679,2026-05-22,2026-06-10,no,no,Office equipment purchase
+E0125,EMP023,Geeta,HR,Guntur,equipment,12528,2026-08-25,2026-09-03,yes,no,Office equipment purchase
+E0791,EMP003,Arjun,HR,Vijayawada,flight,19725,2026-07-27,2026-08-08,no,no,Economy flight for project work
+E0827,EMP026,Mohan,Sales,Chennai,hotel,5658,2026-02-25,2026-03-04,no,no,Hotel stay for client visit
+E0051,EMP013,Neha,HR,Chennai,local_travel,643,2026-03-13,2026-04-04,no,no,Cab for client meeting
+E0354,EMP006,Anil,Sales,Jaipur,hotel,3967,2026-09-30,2026-10-21,no,no,Hotel stay for client visit
+E0932,EMP006,Anil,Sales,Jaipur,meals,1480,2026-08-05,2026-08-29,no,no,Meals during business travel
+E0143,EMP019,Deepa,Finance,Hyderabad,meals,1480,2026-04-16,2026-04-30,no,no,Meals during business travel
+E0471,EMP030,Tarun,Marketing,Vijayawada,flight,19600,2026-08-07,2026-08-25,no,no,Economy flight for project work
+E0400,EMP015,Lakshmi,Marketing,Chennai,flight,11110,2026-07-01,2026-07-06,no,no,Economy flight for project work
+E0630,EMP014,Manoj,Finance,Pune,hotel,4140,2026-05-05,2026-05-21,no,no,Hotel stay for client visit
+E0321,EMP015,Lakshmi,Marketing,Delhi,local_travel,1021,2026-06-30,2026-07-05,no,no,Cab for client meeting
+E0020,EMP005,Kiran,Marketing,Mumbai,hotel,2898,2026-03-27,2026-04-18,no,no,Hotel stay for client visit
+E0814,EMP006,Anil,Sales,Bengaluru,flight,6155,2026-03-06,2026-03-09,no,no,Economy flight for project work
+E0834,EMP021,Swathi,Sales,Guntur,hotel,2979,2026-01-05,2026-01-11,no,no,Hotel stay for client visit
+E0882,EMP027,Kavya,Engineering,Bengaluru,meals,1278,2026-04-02,2026-04-03,no,no,Meals during business travel
+E0408,EMP021,Swathi,Sales,Jaipur,equipment,6738,2026-08-11,2026-08-29,no,no,Office equipment purchase
+E0538,EMP017,Anita,Engineering,Jaipur,flight,5326,2026-07-08,2026-07-19,no,no,Economy flight for project work
+E0868,EMP009,Divya,Finance,Kolkata,hotel,3370,2026-07-08,2026-07-20,no,no,Hotel stay for client visit
+E0039,EMP013,Neha,HR,Delhi,hotel,2496,2026-05-12,2026-05-19,no,no,Hotel stay for client visit
+E0176,EMP008,Vikram,HR,Jaipur,hotel,2280,2026-06-01,2026-06-09,no,no,Hotel stay for client visit
+E0246,EMP028,Rohit,HR,Delhi,local_travel,994,2026-07-29,2026-08-15,no,no,Cab for client meeting
+E0833,EMP023,Geeta,HR,Vijayawada,equipment,17902,2026-04-01,2026-04-23,yes,no,Office equipment purchase
+E0738,EMP002,Priya,Engineering,Pune,hotel,2595,2026-02-02,2026-02-09,no,no,Hotel stay for client visit
+E0759,EMP006,Anil,Sales,Delhi,equipment,4144,2026-01-08,2026-01-29,no,no,Office equipment purchase
+E0906,EMP009,Divya,Finance,Vijayawada,equipment,5002,2026-09-08,2026-09-29,no,no,Office equipment purchase
+E0155,EMP015,Lakshmi,Marketing,Vijayawada,flight,4202,2026-02-19,2026-03-02,no,no,Economy flight for project work
+E0288,EMP014,Manoj,Finance,Bengaluru,meals,796,2026-01-05,2026-01-25,no,no,Meals during business travel
+E0614,EMP003,Arjun,HR,Bengaluru,meals,1124,2026-01-22,2026-02-01,no,no,Meals during business travel
+E0570,EMP022,Naveen,Engineering,Mumbai,equipment,15253,2026-03-12,2026-03-20,yes,no,Office equipment purchase
+E0968,EMP026,Mohan,Sales,Kolkata,meals,2921,2026-03-02,2026-03-12,no,no,Meals during business travel
+E0018,EMP009,Divya,Finance,Vijayawada,meals,1303,2026-08-12,2026-08-31,no,no,Meals during business travel
+E0128,EMP004,Sneha,Finance,Hyderabad,flight,12273,2026-04-14,2026-04-24,no,no,Economy flight for project work
+E0323,EMP017,Anita,Engineering,Mumbai,equipment,5068,2026-03-24,2026-04-03,no,no,Office equipment purchase
+E0256,EMP015,Lakshmi,Marketing,Vijayawada,equipment,13598,2026-01-26,2026-02-10,yes,no,Office equipment purchase
+E0984,EMP029,Sunita,Finance,Hyderabad,equipment,50374,2026-01-20,2026-02-07,yes,no,Office equipment purchase
+E0969,EMP001,Ravi,Sales,Vijayawada,local_travel,2965,2026-06-23,2026-06-30,no,no,Cab for client meeting
+E0191,EMP003,Arjun,HR,Guntur,equipment,5306,2026-06-05,2026-06-16,no,no,Office equipment purchase
+E0116,EMP030,Tarun,Marketing,Jaipur,local_travel,1755,2026-09-09,2026-09-24,no,no,Cab for client meeting
+E0621,EMP005,Kiran,Marketing,Vijayawada,equipment,17087,2026-07-08,2026-07-09,yes,no,Office equipment purchase
+E0607,EMP013,Neha,HR,Mumbai,meals,1373,2026-01-21,2026-01-27,no,no,Meals during business travel
+E0181,EMP015,Lakshmi,Marketing,Bengaluru,equipment,8608,2026-05-15,2026-05-30,no,no,Office equipment purchase
+E0302,EMP020,Varun,Marketing,Delhi,flight,17110,2026-04-07,2026-04-25,no,no,Economy flight for project work
+E0889,EMP023,Geeta,HR,Vijayawada,flight,3272,2026-01-09,2026-02-03,no,no,Economy flight for project work
+E0717,EMP024,Ajay,Finance,Delhi,local_travel,1118,2026-01-14,2026-01-18,no,no,Cab for client meeting
+E0850,EMP027,Kavya,Engineering,Chennai,meals,615,2026-05-12,2026-06-01,no,no,Meals during business travel
+E0690,EMP001,Ravi,Sales,Chennai,meals,1490,2026-06-08,2026-06-22,no,no,Meals during business travel
+E0666,EMP010,Rahul,Marketing,Vijayawada,meals,570,2026-02-23,2026-03-11,no,no,Meals during business travel
+E0518,EMP010,Rahul,Marketing,Guntur,local_travel,1796,2026-06-26,2026-07-14,no,no,Cab for client meeting
+E0989,EMP018,Sanjay,HR,Hyderabad,meals,583,2026-03-16,2026-05-04,no,no,Meals during business travel
+E0046,EMP002,Priya,Engineering,Hyderabad,meals,645,2026-02-05,2026-03-01,no,no,Meals during business travel
+E0914,EMP012,Suresh,Engineering,Mumbai,meals,973,2026-05-13,2026-05-15,no,no,Meals during business travel
+E0158,EMP007,Meera,Engineering,Kolkata,flight,4691,2026-05-21,2026-06-08,no,no,Economy flight for project work
+E0818,EMP025,Rekha,Marketing,Hyderabad,meals,1177,2026-05-04,2026-05-07,no,no,Meals during business travel
+E0172,EMP001,Ravi,Sales,Vijayawada,hotel,3871,2026-03-19,2026-04-02,no,no,Hotel stay for client visit
+E0017,EMP005,Kiran,Marketing,Pune,flight,18035,2026-05-20,2026-05-25,no,no,Economy flight for project work
+E0512,EMP005,Kiran,Marketing,Bengaluru,meals,711,2026-06-18,2026-06-26,no,no,Meals during business travel
+E0049,EMP019,Deepa,Finance,Jaipur,hotel,3008,2026-08-07,2026-08-29,no,no,Hotel stay for client visit
+E0976,EMP028,Rohit,HR,Pune,equipment,14793,2026-07-21,2026-07-29,no,no,Office equipment purchase
+E0845,EMP012,Suresh,Engineering,Guntur,meals,1044,2026-01-09,2026-02-01,no,no,Meals during business travel
+E0516,EMP022,Naveen,Engineering,Kolkata,hotel,4600,2026-07-07,2026-07-10,no,no,Hotel stay for client visit
+E0828,EMP026,Mohan,Sales,Pune,equipment,12089,2026-07-23,2026-08-13,yes,no,Office equipment purchase
+E0481,EMP026,Mohan,Sales,Hyderabad,hotel,2183,2026-03-04,2026-03-05,no,no,Hotel stay for client visit
+E0284,EMP027,Kavya,Engineering,Hyderabad,hotel,2883,2026-03-02,2026-03-27,no,no,Hotel stay for client visit
+E0723,EMP021,Swathi,Sales,Guntur,local_travel,1799,2026-06-03,2026-06-21,no,no,Cab for client meeting
+E0685,EMP007,Meera,Engineering,Chennai,meals,468,2026-01-16,2026-02-04,no,no,Meals during business travel
+E0226,EMP028,Rohit,HR,Pune,hotel,3448,2026-06-01,2026-06-21,no,no,Hotel stay for client visit
+E0027,EMP004,Sneha,Finance,Kolkata,local_travel,139,2026-07-09,2026-07-19,no,no,Cab for client meeting
+E0787,EMP021,Swathi,Sales,Mumbai,hotel,6154,2026-01-20,2026-02-08,no,no,Hotel stay for client visit
+E0438,EMP023,Geeta,HR,Mumbai,flight,3309,2026-04-02,2026-04-05,no,no,Economy flight for project work
+E0975,EMP013,Neha,HR,Mumbai,equipment,11092,2026-07-08,2026-07-12,no,no,Office equipment purchase
+E0365,EMP007,Meera,Engineering,Kolkata,local_travel,538,2026-03-16,2026-03-20,no,no,Cab for client meeting
+E0230,EMP022,Naveen,Engineering,Jaipur,equipment,21105,2026-05-21,2026-05-22,yes,no,Office equipment purchase
+E0038,EMP014,Manoj,Finance,Guntur,flight,16879,2026-09-01,2026-09-25,no,no,Economy flight for project work
+E0970,EMP007,Meera,Engineering,Hyderabad,local_travel,2434,2026-09-29,2026-10-24,no,no,Cab for client meeting
+E0375,EMP006,Anil,Sales,Delhi,meals,877,2026-08-27,2026-09-17,no,no,Meals during business travel
+E0470,EMP015,Lakshmi,Marketing,Pune,flight,5423,2026-09-07,2026-09-26,no,no,Economy flight for project work
+E0972,EMP019,Deepa,Finance,Bengaluru,local_travel,2772,2026-01-27,2026-02-05,no,no,Cab for client meeting
+E0855,EMP017,Anita,Engineering,Bengaluru,equipment,2774,2026-01-21,2026-02-07,no,no,Office equipment purchase
+E0709,EMP028,Rohit,HR,Mumbai,local_travel,1542,2026-09-30,2026-10-25,no,no,Cab for client meeting
+E0844,EMP026,Mohan,Sales,Pune,hotel,4595,2026-04-27,2026-05-19,no,no,Hotel stay for client visit
+E0195,EMP012,Suresh,Engineering,Pune,meals,1341,2026-02-20,2026-03-05,no,no,Meals during business travel
+E0859,EMP009,Divya,Finance,Bengaluru,local_travel,1223,2026-05-06,2026-05-15,no,no,Cab for client meeting
+E0869,EMP012,Suresh,Engineering,Vijayawada,equipment,9444,2026-01-15,2026-01-29,no,no,Office equipment purchase
+E0504,EMP014,Manoj,Finance,Vijayawada,flight,10161,2026-02-26,2026-03-22,no,no,Economy flight for project work
+E0974,EMP002,Priya,Engineering,Mumbai,equipment,14445,2026-08-31,2026-09-21,no,no,Office equipment purchase
+E0835,EMP012,Suresh,Engineering,Hyderabad,hotel,3636,2026-07-31,2026-08-19,no,no,Hotel stay for client visit
+E0580,EMP022,Naveen,Engineering,Pune,meals,962,2026-02-17,2026-03-08,no,no,Meals during business travel
+E0973,EMP010,Rahul,Marketing,Jaipur,equipment,10985,2026-04-17,2026-05-10,no,no,Office equipment purchase
+E0163,EMP016,Harish,Sales,Pune,local_travel,1809,2026-09-03,2026-09-11,no,no,Cab for client meeting
+E0707,EMP030,Tarun,Marketing,Bengaluru,hotel,5957,2026-09-11,2026-09-15,no,no,Hotel stay for client visit
+E0153,EMP011,Pooja,Sales,Pune,local_travel,782,2026-02-27,2026-03-05,no,no,Cab for client meeting
+E0686,EMP012,Suresh,Engineering,Bengaluru,equipment,5035,2026-07-16,2026-08-06,no,no,Office equipment purchase
+E0705,EMP014,Manoj,Finance,Bengaluru,hotel,2849,2026-09-09,2026-09-28,no,no,Hotel stay for client visit
+E0760,EMP021,Swathi,Sales,Chennai,hotel,7491,2026-04-24,2026-05-16,no,no,Hotel stay for client visit
+E0112,EMP004,Sneha,Finance,Jaipur,local_travel,1749,2026-01-26,2026-02-07,no,no,Cab for client meeting
+E0227,EMP019,Deepa,Finance,Guntur,local_travel,312,2026-09-21,2026-09-28,no,no,Cab for client meeting
+E0693,EMP007,Meera,Engineering,Delhi,hotel,6077,2026-04-17,2026-05-12,no,no,Hotel stay for client visit
+E0104,EMP015,Lakshmi,Marketing,Guntur,flight,9935,2026-06-26,2026-07-21,no,no,Economy flight for project work
+E0422,EMP030,Tarun,Marketing,Kolkata,hotel,3311,2026-07-13,2026-07-24,no,no,Hotel stay for client visit
+E0420,EMP015,Lakshmi,Marketing,Hyderabad,local_travel,879,2026-07-07,2026-07-17,no,no,Cab for client meeting
+E0755,EMP029,Sunita,Finance,Kolkata,local_travel,592,2026-06-18,2026-07-01,no,no,Cab for client meeting
+E0587,EMP002,Priya,Engineering,Vijayawada,flight,18696,2026-02-18,2026-02-27,no,no,Economy flight for project work
+E0785,EMP021,Swathi,Sales,Delhi,equipment,6759,2026-05-28,2026-06-02,no,no,Office equipment purchase
+E0673,EMP011,Pooja,Sales,Bengaluru,meals,610,2026-08-27,2026-09-01,no,no,Meals during business travel
+E0120,EMP029,Sunita,Finance,Guntur,local_travel,672,2026-05-26,2026-06-13,no,no,Cab for client meeting
+E0054,EMP029,Sunita,Finance,Bengaluru,local_travel,814,2026-02-09,2026-02-17,no,no,Cab for client meeting
+E0152,EMP021,Swathi,Sales,Jaipur,meals,1092,2026-02-20,2026-03-08,no,no,Meals during business travel
+E0404,EMP008,Vikram,HR,Pune,hotel,3797,2026-02-02,2026-02-07,no,no,Hotel stay for client visit
+E0950,EMP011,Pooja,Sales,Bengaluru,flight,3000,2026-04-28,2026-05-28,no,no,Economy flight for project work
+E0208,EMP003,Arjun,HR,Jaipur,meals,620,2026-04-21,2026-05-10,no,no,Meals during business travel
+E0659,EMP020,Varun,Marketing,Vijayawada,local_travel,1425,2026-05-29,2026-06-08,no,no,Cab for client meeting
+E0848,EMP029,Sunita,Finance,Guntur,local_travel,547,2026-05-22,2026-05-28,no,no,Cab for client meeting
+E0836,EMP024,Ajay,Finance,Vijayawada,meals,231,2026-02-09,2026-02-12,no,no,Meals during business travel
+E0009,EMP020,Varun,Marketing,Hyderabad,equipment,21599,2026-07-09,2026-07-28,yes,no,Office equipment purchase
+E0812,EMP008,Vikram,HR,Jaipur,equipment,3255,2026-07-17,2026-07-30,no,no,Office equipment purchase
+E0037,EMP004,Sneha,Finance,Pune,flight,9239,2026-02-23,2026-03-17,no,no,Economy flight for project work
+E0453,EMP015,Lakshmi,Marketing,Bengaluru,hotel,5530,2026-09-24,2026-10-08,no,no,Hotel stay for client visit
+E0652,EMP006,Anil,Sales,Pune,hotel,2203,2026-04-24,2026-05-02,no,no,Hotel stay for client visit
+E0254,EMP002,Priya,Engineering,Kolkata,local_travel,1025,2026-02-03,2026-02-15,no,no,Cab for client meeting
+E0304,EMP006,Anil,Sales,Jaipur,flight,16962,2026-08-20,2026-09-01,no,no,Economy flight for project work
+E0751,EMP003,Arjun,HR,Bengaluru,meals,1266,2026-03-27,2026-04-10,no,no,Meals during business travel
+E0572,EMP007,Meera,Engineering,Chennai,local_travel,252,2026-03-25,2026-03-29,no,no,Cab for client meeting
+E0624,EMP026,Mohan,Sales,Delhi,flight,13104,2026-07-27,2026-08-12,no,no,Economy flight for project work
+E0714,EMP017,Anita,Engineering,Hyderabad,local_travel,203,2026-04-29,2026-05-17,no,no,Cab for client meeting
+E0724,EMP002,Priya,Engineering,Guntur,equipment,4483,2026-03-30,2026-04-15,no,no,Office equipment purchase
+E0263,EMP005,Kiran,Marketing,Jaipur,local_travel,1888,2026-06-24,2026-06-27,no,no,Cab for client meeting
+E0611,EMP009,Divya,Finance,Delhi,meals,917,2026-01-05,2026-01-07,no,no,Meals during business travel
+E0298,EMP012,Suresh,Engineering,Chennai,hotel,4343,2026-01-29,2026-02-19,no,no,Hotel stay for client visit
+E0415,EMP009,Divya,Finance,Chennai,equipment,2688,2026-07-17,2026-08-08,no,no,Office equipment purchase
+E0151,EMP017,Anita,Engineering,Bengaluru,hotel,5854,2026-08-19,2026-08-28,no,no,Hotel stay for client visit
+E0793,EMP006,Anil,Sales,Bengaluru,equipment,15621,2026-04-06,2026-04-25,yes,no,Office equipment purchase
+E0641,EMP010,Rahul,Marketing,Guntur,hotel,3241,2026-05-28,2026-06-13,no,no,Hotel stay for client visit
+E0894,EMP005,Kiran,Marketing,Delhi,meals,573,2026-06-02,2026-06-06,no,no,Meals during business travel
+E0551,EMP026,Mohan,Sales,Mumbai,hotel,4744,2026-08-12,2026-08-21,no,no,Hotel stay for client visit
+E0802,EMP017,Anita,Engineering,Chennai,meals,357,2026-05-28,2026-06-04,no,no,Meals during business travel
+E0489,EMP028,Rohit,HR,Hyderabad,hotel,4747,2026-07-22,2026-08-11,no,no,Hotel stay for client visit
+E0148,EMP029,Sunita,Finance,Jaipur,hotel,2163,2026-08-14,2026-09-07,no,no,Hotel stay for client visit
+E0147,EMP017,Anita,Engineering,Pune,local_travel,657,2026-09-14,2026-09-29,no,no,Cab for client meeting
+E0897,EMP023,Geeta,HR,Hyderabad,local_travel,356,2026-08-17,2026-09-10,no,no,Cab for client meeting
+E0936,EMP029,Sunita,Finance,Kolkata,equipment,12544,2026-06-15,2026-07-03,yes,no,Office equipment purchase
+E0744,EMP030,Tarun,Marketing,Kolkata,equipment,8390,2026-04-15,2026-05-10,no,no,Office equipment purchase
+E0660,EMP011,Pooja,Sales,Kolkata,hotel,2261,2026-05-26,2026-06-16,no,no,Hotel stay for client visit
+E0349,EMP015,Lakshmi,Marketing,Kolkata,local_travel,1163,2026-09-25,2026-09-30,no,no,Cab for client meeting
+E0464,EMP011,Pooja,Sales,Bengaluru,local_travel,915,2026-06-03,2026-06-27,no,no,Cab for client meeting
+E0326,EMP021,Swathi,Sales,Hyderabad,equipment,5101,2026-06-09,2026-06-29,no,no,Office equipment purchase
+E0187,EMP019,Deepa,Finance,Hyderabad,flight,3265,2026-01-30,2026-02-19,no,no,Economy flight for project work
+E0124,EMP018,Sanjay,HR,Guntur,equipment,16507,2026-06-30,2026-07-14,yes,no,Office equipment purchase
+E0858,EMP004,Sneha,Finance,Pune,meals,1389,2026-07-09,2026-07-29,no,no,Meals during business travel
+E0609,EMP008,Vikram,HR,Guntur,meals,359,2026-07-01,2026-07-12,no,no,Meals during business travel
+E0144,EMP021,Swathi,Sales,Vijayawada,hotel,2920,2026-05-21,2026-05-26,no,no,Hotel stay for client visit
+E0963,EMP020,Varun,Marketing,Guntur,meals,2206,2026-06-10,2026-06-16,no,no,Meals during business travel
+E0198,EMP020,Varun,Marketing,Kolkata,meals,251,2026-04-28,2026-05-19,no,no,Meals during business travel
+E0610,EMP015,Lakshmi,Marketing,Delhi,meals,887,2026-05-20,2026-05-27,no,no,Meals during business travel
+E0280,EMP017,Anita,Engineering,Mumbai,flight,15991,2026-07-15,2026-07-23,no,no,Economy flight for project work
+E0294,EMP002,Priya,Engineering,Guntur,equipment,5371,2026-09-07,2026-09-28,no,no,Office equipment purchase
+E0401,EMP024,Ajay,Finance,Chennai,local_travel,1892,2026-03-03,2026-03-05,no,no,Cab for client meeting
+E0123,EMP023,Geeta,HR,Chennai,local_travel,928,2026-06-10,2026-07-02,no,no,Cab for client meeting
+E0184,EMP009,Divya,Finance,Pune,local_travel,1513,2026-08-26,2026-09-05,no,no,Cab for client meeting
+E0203,EMP014,Manoj,Finance,Kolkata,hotel,4521,2026-05-28,2026-05-30,no,no,Hotel stay for client visit
+E0439,EMP019,Deepa,Finance,Pune,flight,13855,2026-01-26,2026-02-03,no,no,Economy flight for project work
+E0247,EMP024,Ajay,Finance,Pune,hotel,3270,2026-04-28,2026-05-09,no,no,Hotel stay for client visit
+E0416,EMP028,Rohit,HR,Jaipur,equipment,2295,2026-02-11,2026-02-18,no,no,Office equipment purchase
+E0781,EMP019,Deepa,Finance,Bengaluru,equipment,19532,2026-07-10,2026-07-21,yes,no,Office equipment purchase
+E0982,EMP021,Swathi,Sales,Vijayawada,equipment,48291,2026-06-08,2026-06-16,yes,no,Office equipment purchase
+E0911,EMP022,Naveen,Engineering,Kolkata,meals,387,2026-02-04,2026-02-06,no,no,Meals during business travel
+E0864,EMP005,Kiran,Marketing,Pune,flight,9424,2026-09-04,2026-09-05,no,no,Economy flight for project work
+E0892,EMP009,Divya,Finance,Pune,flight,10228,2026-05-07,2026-05-24,no,no,Economy flight for project work
+E0130,EMP002,Priya,Engineering,Bengaluru,equipment,9988,2026-06-03,2026-06-26,no,no,Office equipment purchase
+E0638,EMP016,Harish,Sales,Pune,local_travel,1441,2026-09-04,2026-09-06,no,no,Cab for client meeting
+E0403,EMP015,Lakshmi,Marketing,Jaipur,hotel,2137,2026-01-29,2026-02-06,no,no,Hotel stay for client visit
+E0789,EMP018,Sanjay,HR,Vijayawada,local_travel,1930,2026-09-03,2026-09-24,no,no,Cab for client meeting
+E0775,EMP020,Varun,Marketing,Bengaluru,meals,652,2026-05-14,2026-05-21,no,no,Meals during business travel
+E0736,EMP016,Harish,Sales,Guntur,hotel,4303,2026-08-06,2026-08-28,no,no,Hotel stay for client visit
+E0918,EMP012,Suresh,Engineering,Hyderabad,local_travel,1209,2026-08-25,2026-08-26,no,no,Cab for client meeting
+E0220,EMP004,Sneha,Finance,Jaipur,equipment,15096,2026-03-04,2026-03-25,yes,no,Office equipment purchase
+E0642,EMP010,Rahul,Marketing,Chennai,hotel,3100,2026-08-19,2026-09-13,no,no,Hotel stay for client visit
+E0920,EMP011,Pooja,Sales,Jaipur,local_travel,589,2026-02-06,2026-02-28,no,no,Cab for client meeting
+E0757,EMP026,Mohan,Sales,Guntur,equipment,17852,2026-09-22,2026-10-07,yes,no,Office equipment purchase
+E0811,EMP024,Ajay,Finance,Hyderabad,equipment,6495,2026-06-29,2026-07-14,no,no,Office equipment purchase
+E0924,EMP004,Sneha,Finance,Mumbai,meals,613,2026-09-10,2026-09-17,no,no,Meals during business travel
+E0625,EMP021,Swathi,Sales,Hyderabad,flight,5986,2026-07-22,2026-07-28,no,no,Economy flight for project work
+E0843,EMP016,Harish,Sales,Jaipur,flight,3896,2026-03-05,2026-03-14,no,no,Economy flight for project work
+E0765,EMP001,Ravi,Sales,Pune,flight,13367,2026-07-23,2026-08-14,no,no,Economy flight for project work
+E0387,EMP015,Lakshmi,Marketing,Delhi,equipment,18219,2026-07-09,2026-07-12,yes,no,Office equipment purchase
+E0977,EMP023,Geeta,HR,Kolkata,equipment,18332,2026-02-24,2026-03-07,no,no,Office equipment purchase
+E0510,EMP009,Divya,Finance,Hyderabad,local_travel,1272,2026-09-25,2026-10-17,no,no,Cab for client meeting
+E0268,EMP005,Kiran,Marketing,Chennai,flight,10423,2026-03-25,2026-03-28,no,no,Economy flight for project work
+E0824,EMP018,Sanjay,HR,Chennai,flight,16540,2026-09-09,2026-09-15,no,no,Economy flight for project work
+E0442,EMP019,Deepa,Finance,Mumbai,local_travel,524,2026-03-19,2026-04-13,no,no,Cab for client meeting
+E0497,EMP027,Kavya,Engineering,Bengaluru,flight,9393,2026-07-20,2026-08-07,no,no,Economy flight for project work
+E0113,EMP012,Suresh,Engineering,Pune,equipment,22676,2026-02-09,2026-02-26,yes,no,Office equipment purchase
+E0692,EMP020,Varun,Marketing,Vijayawada,hotel,4944,2026-03-06,2026-03-16,no,no,Hotel stay for client visit
+E0233,EMP024,Ajay,Finance,Mumbai,meals,387,2026-07-16,2026-07-30,no,no,Meals during business travel
+E0874,EMP008,Vikram,HR,Bengaluru,hotel,4814,2026-06-16,2026-07-07,no,no,Hotel stay for client visit
+E0608,EMP008,Vikram,HR,Guntur,equipment,21033,2026-02-27,2026-03-15,yes,no,Office equipment purchase
+E0672,EMP028,Rohit,HR,Vijayawada,meals,445,2026-08-04,2026-08-06,no,no,Meals during business travel
+E0374,EMP029,Sunita,Finance,Vijayawada,flight,19184,2026-09-01,2026-09-10,no,no,Economy flight for project work
+E0986,EMP020,Varun,Marketing,Pune,meals,1366,2026-05-01,2026-06-22,no,no,Meals during business travel
+E0847,EMP030,Tarun,Marketing,Delhi,local_travel,1235,2026-04-06,2026-04-22,no,no,Cab for client meeting
+E0234,EMP012,Suresh,Engineering,Guntur,flight,8157,2026-02-17,2026-02-19,no,no,Economy flight for project work
+E0790,EMP008,Vikram,HR,Guntur,meals,1003,2026-06-02,2026-06-07,no,no,Meals during business travel
+E0677,EMP005,Kiran,Marketing,Kolkata,meals,380,2026-08-12,2026-08-25,no,no,Meals during business travel
+E0318,EMP012,Suresh,Engineering,Vijayawada,local_travel,1272,2026-09-01,2026-09-19,no,no,Cab for client meeting
+E0649,EMP027,Kavya,Engineering,Hyderabad,meals,954,2026-07-27,2026-08-17,no,no,Meals during business travel
+E0411,EMP028,Rohit,HR,Kolkata,equipment,8896,2026-04-30,2026-05-10,no,no,Office equipment purchase
+E0903,EMP007,Meera,Engineering,Chennai,flight,4098,2026-08-28,2026-09-21,no,no,Economy flight for project work
+E0710,EMP022,Naveen,Engineering,Jaipur,equipment,8339,2026-09-29,2026-10-22,no,no,Office equipment purchase
+E0359,EMP011,Pooja,Sales,Kolkata,meals,1291,2026-05-20,2026-06-09,no,no,Meals during business travel
+E0259,EMP006,Anil,Sales,Vijayawada,hotel,4646,2026-05-11,2026-06-03,no,no,Hotel stay for client visit
+E0745,EMP006,Anil,Sales,Hyderabad,meals,1119,2026-02-12,2026-02-18,no,no,Meals during business travel
+E0628,EMP025,Rekha,Marketing,Mumbai,equipment,5952,2026-02-23,2026-02-26,no,no,Office equipment purchase
+E0633,EMP002,Priya,Engineering,Chennai,meals,458,2026-06-17,2026-07-11,no,no,Meals during business travel
+E0283,EMP020,Varun,Marketing,Kolkata,meals,1118,2026-01-07,2026-01-10,no,no,Meals during business travel
+E0377,EMP020,Varun,Marketing,Chennai,equipment,6750,2026-07-31,2026-08-14,no,no,Office equipment purchase
+E0385,EMP024,Ajay,Finance,Bengaluru,flight,17908,2026-07-15,2026-07-29,no,no,Economy flight for project work
+E0225,EMP002,Priya,Engineering,Bengaluru,local_travel,1239,2026-06-22,2026-07-14,no,no,Cab for client meeting
+E0958,EMP019,Deepa,Finance,Pune,hotel,7672,2026-04-15,2026-05-03,no,no,Hotel stay for client visit
+E0948,EMP012,Suresh,Engineering,Chennai,local_travel,2000,2026-08-06,2026-08-10,no,no,Cab for client meeting
+E0473,EMP021,Swathi,Sales,Guntur,meals,540,2026-01-27,2026-02-15,no,no,Meals during business travel
+E0348,EMP002,Priya,Engineering,Mumbai,equipment,2484,2026-03-16,2026-04-08,no,no,Office equipment purchase
+E0506,EMP025,Rekha,Marketing,Kolkata,hotel,2480,2026-05-06,2026-05-13,no,no,Hotel stay for client visit
+E0640,EMP002,Priya,Engineering,Guntur,flight,10784,2026-05-22,2026-06-03,no,no,Economy flight for project work
+E0992,EMP024,Ajay,Finance,Bengaluru,meals,1441,2026-03-06,2026-04-23,no,no,Meals during business travel
+E0933,EMP022,Naveen,Engineering,Jaipur,hotel,3466,2026-08-27,2026-09-19,no,no,Hotel stay for client visit
+E0910,EMP012,Suresh,Engineering,Jaipur,flight,8078,2026-02-19,2026-02-27,no,no,Economy flight for project work
+E0620,EMP004,Sneha,Finance,Hyderabad,local_travel,586,2026-01-30,2026-02-12,no,no,Cab for client meeting
+E0860,EMP012,Suresh,Engineering,Jaipur,flight,14242,2026-04-09,2026-04-25,no,no,Economy flight for project work
+E0808,EMP029,Sunita,Finance,Jaipur,flight,3610,2026-02-17,2026-02-24,no,no,Economy flight for project work
+E0646,EMP005,Kiran,Marketing,Vijayawada,local_travel,926,2026-09-30,2026-10-19,no,no,Cab for client meeting
+E0851,EMP004,Sneha,Finance,Bengaluru,local_travel,1695,2026-09-14,2026-10-04,no,no,Cab for client meeting
+E0557,EMP026,Mohan,Sales,Mumbai,meals,1332,2026-08-07,2026-08-15,no,no,Meals during business travel
+E0962,EMP012,Suresh,Engineering,Guntur,meals,2368,2026-07-02,2026-07-09,no,no,Meals during business travel
+E0578,EMP004,Sneha,Finance,Vijayawada,flight,11187,2026-02-26,2026-03-03,no,no,Economy flight for project work
+E0796,EMP030,Tarun,Marketing,Chennai,hotel,6242,2026-07-08,2026-07-21,no,no,Hotel stay for client visit
+E0086,EMP023,Geeta,HR,Jaipur,flight,9371,2026-07-20,2026-08-05,no,no,Economy flight for project work
+E0243,EMP028,Rohit,HR,Kolkata,hotel,2318,2026-08-12,2026-08-31,no,no,Hotel stay for client visit
+E0699,EMP004,Sneha,Finance,Kolkata,local_travel,202,2026-06-02,2026-06-14,no,no,Cab for client meeting
+E0160,EMP023,Geeta,HR,Jaipur,hotel,2980,2026-03-27,2026-04-06,no,no,Hotel stay for client visit
+E0525,EMP016,Harish,Sales,Mumbai,hotel,3748,2026-02-13,2026-02-18,no,no,Hotel stay for client visit
+E0036,EMP019,Deepa,Finance,Bengaluru,equipment,19711,2026-09-04,2026-09-12,yes,no,Office equipment purchase
+E0541,EMP026,Mohan,Sales,Mumbai,meals,323,2026-07-27,2026-08-13,no,no,Meals during business travel
+E0171,EMP028,Rohit,HR,Jaipur,equipment,11878,2026-02-25,2026-03-12,yes,no,Office equipment purchase
+E0655,EMP020,Varun,Marketing,Chennai,hotel,4067,2026-06-10,2026-07-03,no,no,Hotel stay for client visit
+E0895,EMP009,Divya,Finance,Jaipur,flight,17836,2026-06-18,2026-06-19,no,no,Economy flight for project work
+E0862,EMP006,Anil,Sales,Hyderabad,flight,17769,2026-03-13,2026-04-01,no,no,Economy flight for project work
+E0852,EMP028,Rohit,HR,Vijayawada,hotel,2173,2026-09-08,2026-09-20,no,no,Hotel stay for client visit
+E0949,EMP024,Ajay,Finance,Mumbai,equipment,10000,2026-06-10,2026-06-27,no,no,Office equipment purchase
+E0734,EMP012,Suresh,Engineering,Hyderabad,equipment,23498,2026-03-13,2026-04-05,yes,no,Office equipment purchase
+E0096,EMP007,Meera,Engineering,Pune,flight,5040,2026-07-23,2026-08-17,no,no,Economy flight for project work
+E0564,EMP005,Kiran,Marketing,Vijayawada,meals,702,2026-01-08,2026-01-22,no,no,Meals during business travel
+E0241,EMP013,Neha,HR,Bengaluru,flight,7233,2026-09-18,2026-10-06,no,no,Economy flight for project work
+E0743,EMP018,Sanjay,HR,Pune,flight,13245,2026-05-13,2026-05-20,no,no,Economy flight for project work
+E0575,EMP010,Rahul,Marketing,Bengaluru,hotel,7620,2026-02-20,2026-03-15,no,no,Hotel stay for client visit
+E0691,EMP020,Varun,Marketing,Vijayawada,hotel,3105,2026-03-16,2026-03-30,no,no,Hotel stay for client visit
+E0461,EMP001,Ravi,Sales,Bengaluru,hotel,4495,2026-06-24,2026-07-14,no,no,Hotel stay for client visit
+E0554,EMP009,Divya,Finance,Guntur,meals,522,2026-02-26,2026-03-17,no,no,Meals during business travel
+E0883,EMP028,Rohit,HR,Guntur,hotel,3332,2026-09-01,2026-09-19,no,no,Hotel stay for client visit
+E0207,EMP002,Priya,Engineering,Jaipur,meals,243,2026-06-24,2026-07-02,no,no,Meals during business travel
+E0393,EMP027,Kavya,Engineering,Pune,hotel,3042,2026-01-06,2026-01-30,no,no,Hotel stay for client visit
+E0795,EMP009,Divya,Finance,Chennai,flight,5059,2026-07-13,2026-07-21,no,no,Economy flight for project work
+E0398,EMP017,Anita,Engineering,Vijayawada,meals,1004,2026-03-11,2026-04-04,no,no,Meals during business travel
+E0767,EMP028,Rohit,HR,Mumbai,equipment,23966,2026-02-11,2026-02-23,yes,no,Office equipment purchase
+E0853,EMP029,Sunita,Finance,Guntur,equipment,17133,2026-05-25,2026-06-10,yes,no,Office equipment purchase
+E0218,EMP005,Kiran,Marketing,Guntur,hotel,4491,2026-03-10,2026-03-19,no,no,Hotel stay for client visit
+E0005,EMP009,Divya,Finance,Pune,meals,896,2026-03-25,2026-04-01,no,no,Meals during business travel
+E0769,EMP013,Neha,HR,Hyderabad,hotel,3792,2026-01-20,2026-02-05,no,no,Hotel stay for client visit
+E0643,EMP014,Manoj,Finance,Hyderabad,local_travel,1592,2026-02-19,2026-02-26,no,no,Cab for client meeting
+E0902,EMP027,Kavya,Engineering,Hyderabad,meals,981,2026-05-12,2026-05-25,no,no,Meals during business travel
+E0613,EMP004,Sneha,Finance,Guntur,flight,15299,2026-09-07,2026-09-26,no,no,Economy flight for project work
+E0739,EMP022,Naveen,Engineering,Bengaluru,local_travel,686,2026-05-13,2026-05-18,no,no,Cab for client meeting
+E0547,EMP020,Varun,Marketing,Kolkata,hotel,4507,2026-02-02,2026-02-12,no,no,Hotel stay for client visit
+E0726,EMP015,Lakshmi,Marketing,Pune,hotel,2883,2026-08-05,2026-08-07,no,no,Hotel stay for client visit
+E0684,EMP030,Tarun,Marketing,Chennai,local_travel,437,2026-07-30,2026-07-31,no,no,Cab for client meeting
+E0099,EMP016,Harish,Sales,Jaipur,equipment,8226,2026-04-27,2026-05-06,no,no,Office equipment purchase
+E0805,EMP019,Deepa,Finance,Kolkata,flight,9904,2026-08-03,2026-08-04,no,no,Economy flight for project work
+E0728,EMP030,Tarun,Marketing,Mumbai,equipment,19128,2026-08-14,2026-09-02,yes,no,Office equipment purchase
+E0574,EMP015,Lakshmi,Marketing,Kolkata,meals,831,2026-05-20,2026-05-24,no,no,Meals during business travel
+E0407,EMP010,Rahul,Marketing,Chennai,equipment,14551,2026-05-25,2026-05-27,yes,no,Office equipment purchase
+E0503,EMP027,Kavya,Engineering,Guntur,equipment,18761,2026-01-26,2026-02-20,yes,no,Office equipment purchase
+E0048,EMP003,Arjun,HR,Delhi,equipment,7089,2026-05-05,2026-05-18,no,no,Office equipment purchase
+E0033,EMP018,Sanjay,HR,Mumbai,local_travel,1304,2026-04-27,2026-04-28,no,no,Cab for client meeting
+E0780,EMP020,Varun,Marketing,Kolkata,flight,13759,2026-06-10,2026-07-03,no,no,Economy flight for project work
+E0840,EMP010,Rahul,Marketing,Delhi,equipment,17487,2026-03-05,2026-03-22,yes,no,Office equipment purchase
+E0201,EMP013,Neha,HR,Vijayawada,meals,477,2026-08-25,2026-09-06,no,no,Meals during business travel
+E0135,EMP025,Rekha,Marketing,Delhi,meals,1342,2026-08-06,2026-08-26,no,no,Meals during business travel
+E0028,EMP029,Sunita,Finance,Mumbai,meals,693,2026-02-17,2026-03-13,no,no,Meals during business travel
+E0885,EMP021,Swathi,Sales,Pune,equipment,18152,2026-06-12,2026-06-24,yes,no,Office equipment purchase
+E0231,EMP030,Tarun,Marketing,Hyderabad,meals,832,2026-07-03,2026-07-04,no,no,Meals during business travel
+E0490,EMP012,Suresh,Engineering,Jaipur,flight,6743,2026-08-27,2026-09-16,no,no,Economy flight for project work
+E0773,EMP018,Sanjay,HR,Jaipur,equipment,13913,2026-02-17,2026-02-27,yes,no,Office equipment purchase
+E0379,EMP001,Ravi,Sales,Guntur,flight,11128,2026-05-18,2026-05-31,no,no,Economy flight for project work
+E0289,EMP014,Manoj,Finance,Chennai,local_travel,1268,2026-04-10,2026-05-02,no,no,Cab for client meeting
+E0419,EMP013,Neha,HR,Chennai,flight,9701,2026-05-07,2026-05-25,no,no,Economy flight for project work
+E0675,EMP002,Priya,Engineering,Guntur,meals,1499,2026-01-07,2026-01-22,no,no,Meals during business travel
+E0392,EMP015,Lakshmi,Marketing,Mumbai,equipment,19310,2026-06-11,2026-07-05,yes,no,Office equipment purchase
+E0593,EMP004,Sneha,Finance,Chennai,equipment,6230,2026-05-11,2026-06-02,no,no,Office equipment purchase
+E0499,EMP003,Arjun,HR,Kolkata,flight,8480,2026-01-20,2026-02-14,no,no,Economy flight for project work
+E0139,EMP022,Naveen,Engineering,Chennai,meals,741,2026-03-26,2026-04-03,no,no,Meals during business travel
+E0063,EMP005,Kiran,Marketing,Bengaluru,equipment,15083,2026-01-26,2026-02-05,yes,no,Office equipment purchase
+E0472,EMP029,Sunita,Finance,Guntur,hotel,4873,2026-02-17,2026-02-21,no,no,Hotel stay for client visit
+E0648,EMP002,Priya,Engineering,Mumbai,meals,1134,2026-07-08,2026-07-31,no,no,Meals during business travel
+E0129,EMP010,Rahul,Marketing,Guntur,meals,567,2026-01-12,2026-02-04,no,no,Meals during business travel
+E0981,EMP001,Ravi,Sales,Guntur,equipment,35290,2026-07-01,2026-07-23,yes,no,Office equipment purchase
+E0521,EMP015,Lakshmi,Marketing,Bengaluru,hotel,5615,2026-01-05,2026-01-19,no,no,Hotel stay for client visit
+E0839,EMP006,Anil,Sales,Mumbai,equipment,9555,2026-09-21,2026-09-25,no,no,Office equipment purchase
+E0967,EMP020,Varun,Marketing,Guntur,meals,1998,2026-06-01,2026-06-02,no,no,Meals during business travel
+E0065,EMP025,Rekha,Marketing,Delhi,meals,924,2026-03-25,2026-04-02,no,no,Meals during business travel
+E0813,EMP007,Meera,Engineering,Delhi,meals,233,2026-09-29,2026-10-16,no,no,Meals during business travel
+E0015,EMP027,Kavya,Engineering,Mumbai,local_travel,569,2026-01-21,2026-02-01,no,no,Cab for client meeting
+E0157,EMP014,Manoj,Finance,Vijayawada,hotel,3892,2026-07-09,2026-07-29,no,no,Hotel stay for client visit
+E0041,EMP015,Lakshmi,Marketing,Chennai,flight,5470,2026-02-24,2026-02-26,no,no,Economy flight for project work
+E0493,EMP017,Anita,Engineering,Guntur,meals,489,2026-07-22,2026-08-05,no,no,Meals during business travel
+E0380,EMP011,Pooja,Sales,Kolkata,meals,746,2026-06-08,2026-06-27,no,no,Meals during business travel
+E0188,EMP020,Varun,Marketing,Hyderabad,flight,10540,2026-04-27,2026-05-18,no,no,Economy flight for project work
+E0764,EMP030,Tarun,Marketing,Jaipur,hotel,2932,2026-07-22,2026-08-06,no,no,Hotel stay for client visit
+E0217,EMP030,Tarun,Marketing,Kolkata,hotel,4917,2026-08-20,2026-08-23,no,no,Hotel stay for client visit
+E0792,EMP008,Vikram,HR,Mumbai,equipment,22714,2026-03-30,2026-04-24,yes,no,Office equipment purchase
+E0053,EMP003,Arjun,HR,Jaipur,flight,6276,2026-04-24,2026-05-11,no,no,Economy flight for project work
+E0879,EMP018,Sanjay,HR,Delhi,hotel,5876,2026-07-27,2026-08-13,no,no,Hotel stay for client visit
+E0338,EMP024,Ajay,Finance,Guntur,meals,1383,2026-03-27,2026-04-12,no,no,Meals during business travel
+E0749,EMP002,Priya,Engineering,Guntur,meals,1422,2026-06-08,2026-06-24,no,no,Meals during business travel
+E0720,EMP012,Suresh,Engineering,Kolkata,meals,898,2026-04-29,2026-05-14,no,no,Meals during business travel
+E0725,EMP009,Divya,Finance,Pune,meals,419,2026-04-15,2026-04-22,no,no,Meals during business travel
+E0296,EMP026,Mohan,Sales,Chennai,local_travel,189,2026-04-17,2026-04-19,no,no,Cab for client meeting
+E0702,EMP027,Kavya,Engineering,Delhi,local_travel,863,2026-06-29,2026-07-05,no,no,Cab for client meeting
+E0252,EMP003,Arjun,HR,Bengaluru,local_travel,1000,2026-09-02,2026-09-17,no,no,Cab for client meeting
+E0727,EMP015,Lakshmi,Marketing,Delhi,equipment,15762,2026-09-17,2026-09-18,yes,no,Office equipment purchase
+E0462,EMP011,Pooja,Sales,Guntur,flight,17425,2026-08-13,2026-09-03,no,no,Economy flight for project work
+E0456,EMP017,Anita,Engineering,Chennai,equipment,19741,2026-04-01,2026-04-23,yes,no,Office equipment purchase
+E1001,EMP026,Mohan,Sales,Hyderabad,hotel,2183,2026-03-04,2026-03-05,no,no,Hotel stay for client visit
+E0816,EMP023,Geeta,HR,Guntur,flight,4423,2026-08-12,2026-08-20,no,no,Economy flight for project work
+E0863,EMP026,Mohan,Sales,Delhi,meals,752,2026-05-05,2026-05-23,no,no,Meals during business travel
+E0270,EMP013,Neha,HR,Bengaluru,equipment,20570,2026-03-24,2026-03-30,yes,no,Office equipment purchase
+E0202,EMP024,Ajay,Finance,Pune,equipment,20245,2026-03-25,2026-04-08,yes,no,Office equipment purchase
+E0162,EMP016,Harish,Sales,Delhi,flight,8045,2026-06-03,2026-06-20,no,no,Economy flight for project work
+E0556,EMP012,Suresh,Engineering,Mumbai,meals,1166,2026-07-20,2026-07-25,no,no,Meals during business travel
+E0730,EMP022,Naveen,Engineering,Delhi,meals,993,2026-06-18,2026-07-05,no,no,Meals during business travel
+E0402,EMP008,Vikram,HR,Jaipur,flight,3512,2026-04-20,2026-04-23,no,no,Economy flight for project work
+E0703,EMP015,Lakshmi,Marketing,Pune,hotel,3639,2026-07-21,2026-08-13,no,no,Hotel stay for client visit
+E0477,EMP004,Sneha,Finance,Mumbai,local_travel,1088,2026-06-05,2026-06-19,no,no,Cab for client meeting
+E0822,EMP009,Divya,Finance,Pune,meals,1398,2026-05-18,2026-06-05,no,no,Meals during business travel
+E0772,EMP004,Sneha,Finance,Vijayawada,equipment,5632,2026-01-26,2026-01-27,no,no,Office equipment purchase
+E0106,EMP008,Vikram,HR,Mumbai,equipment,12467,2026-02-09,2026-03-06,yes,no,Office equipment purchase
+E0566,EMP010,Rahul,Marketing,Pune,hotel,4978,2026-02-27,2026-03-06,no,no,Hotel stay for client visit
+E0390,EMP029,Sunita,Finance,Kolkata,equipment,3979,2026-09-23,2026-10-08,no,no,Office equipment purchase
+E0002,EMP019,Deepa,Finance,Vijayawada,hotel,2356,2026-01-21,2026-01-22,no,no,Hotel stay for client visit
+E0942,EMP018,Sanjay,HR,Vijayawada,local_travel,1147,2026-03-25,2026-03-29,no,no,Cab for client meeting
+E0987,EMP005,Kiran,Marketing,Hyderabad,meals,792,2026-08-11,2026-09-29,no,no,Meals during business travel
+E0562,EMP019,Deepa,Finance,Chennai,local_travel,697,2026-06-09,2026-07-03,no,no,Cab for client meeting
+E0081,EMP011,Pooja,Sales,Jaipur,equipment,22453,2026-08-31,2026-09-15,yes,no,Office equipment purchase
+E0206,EMP004,Sneha,Finance,Hyderabad,flight,9219,2026-08-25,2026-08-28,no,no,Economy flight for project work
+E0035,EMP009,Divya,Finance,Vijayawada,hotel,2974,2026-09-10,2026-09-17,no,no,Hotel stay for client visit
+E0776,EMP026,Mohan,Sales,Bengaluru,hotel,7496,2026-02-11,2026-02-21,no,no,Hotel stay for client visit
+E0509,EMP009,Divya,Finance,Guntur,equipment,18441,2026-04-01,2026-04-12,yes,no,Office equipment purchase
+E0428,EMP027,Kavya,Engineering,Vijayawada,hotel,2138,2026-02-12,2026-03-06,no,no,Hotel stay for client visit
+E0455,EMP025,Rekha,Marketing,Pune,local_travel,894,2026-02-17,2026-03-13,no,no,Cab for client meeting
+E0367,EMP008,Vikram,HR,Chennai,equipment,21904,2026-02-25,2026-03-11,yes,no,Office equipment purchase
+E0092,EMP021,Swathi,Sales,Vijayawada,local_travel,1092,2026-05-07,2026-05-16,no,no,Cab for client meeting
+E0340,EMP017,Anita,Engineering,Delhi,hotel,5221,2026-08-27,2026-09-04,no,no,Hotel stay for client visit
+E0898,EMP005,Kiran,Marketing,Chennai,hotel,2738,2026-01-12,2026-01-28,no,no,Hotel stay for client visit
+E0565,EMP012,Suresh,Engineering,Chennai,hotel,6436,2026-01-09,2026-01-20,no,no,Hotel stay for client visit
+E0346,EMP004,Sneha,Finance,Delhi,equipment,5216,2026-07-15,2026-07-26,no,no,Office equipment purchase
+E0777,EMP007,Meera,Engineering,Hyderabad,hotel,2402,2026-09-11,2026-09-22,no,no,Hotel stay for client visit
+E0242,EMP028,Rohit,HR,Delhi,local_travel,913,2026-01-26,2026-02-09,no,no,Cab for client meeting
+E0014,EMP006,Anil,Sales,Jaipur,hotel,4600,2026-04-27,2026-05-19,no,no,Hotel stay for client visit
+E0316,EMP017,Anita,Engineering,Bengaluru,meals,940,2026-04-29,2026-05-03,no,no,Meals during business travel
+E0601,EMP023,Geeta,HR,Bengaluru,hotel,6805,2026-03-18,2026-04-12,no,no,Hotel stay for client visit
+E0388,EMP027,Kavya,Engineering,Delhi,equipment,3023,2026-03-30,2026-04-10,no,no,Office equipment purchase
+E0274,EMP025,Rekha,Marketing,Kolkata,equipment,16128,2026-05-29,2026-06-23,yes,no,Office equipment purchase
+E0167,EMP018,Sanjay,HR,Guntur,flight,13893,2026-07-17,2026-08-01,no,no,Economy flight for project work
+E0841,EMP026,Mohan,Sales,Vijayawada,local_travel,1765,2026-05-13,2026-06-05,no,no,Cab for client meeting
+E0997,EMP020,Varun,Marketing,Jaipur,equipment,2973,2026-02-24,2026-03-21,no,no,Office equipment purchase
+E0647,EMP029,Sunita,Finance,Bengaluru,hotel,3579,2026-04-17,2026-04-19,no,no,Hotel stay for client visit
+E0819,EMP018,Sanjay,HR,Jaipur,local_travel,1895,2026-01-07,2026-01-30,no,no,Cab for client meeting
+E0485,EMP013,Neha,HR,Bengaluru,meals,1085,2026-01-19,2026-02-12,no,no,Meals during business travel
+E0985,EMP005,Kiran,Marketing,Pune,equipment,39784,2026-03-16,2026-03-19,yes,no,Office equipment purchase
+E0505,EMP015,Lakshmi,Marketing,Hyderabad,meals,266,2026-05-19,2026-05-31,no,no,Meals during business travel
+E0832,EMP001,Ravi,Sales,Kolkata,meals,1099,2026-04-14,2026-04-16,no,no,Meals during business travel
+E0244,EMP004,Sneha,Finance,Pune,flight,12486,2026-07-31,2026-08-01,no,no,Economy flight for project work
+E0567,EMP016,Harish,Sales,Chennai,equipment,14756,2026-02-04,2026-02-09,yes,no,Office equipment purchase
+E0876,EMP015,Lakshmi,Marketing,Jaipur,local_travel,1166,2026-08-04,2026-08-10,no,no,Cab for client meeting
+E0563,EMP012,Suresh,Engineering,Chennai,equipment,16201,2026-09-14,2026-10-09,yes,no,Office equipment purchase
+E0687,EMP002,Priya,Engineering,Vijayawada,local_travel,1376,2026-01-29,2026-02-20,no,no,Cab for client meeting
+E0190,EMP026,Mohan,Sales,Mumbai,hotel,4530,2026-08-18,2026-08-20,no,no,Hotel stay for client visit
+E0783,EMP005,Kiran,Marketing,Hyderabad,flight,14779,2026-06-23,2026-07-09,no,no,Economy flight for project work
+E0700,EMP004,Sneha,Finance,Pune,local_travel,1612,2026-01-28,2026-01-29,no,no,Cab for client meeting
+E0476,EMP025,Rekha,Marketing,Pune,local_travel,1048,2026-09-18,2026-09-23,no,no,Cab for client meeting
+E0682,EMP010,Rahul,Marketing,Mumbai,hotel,4442,2026-08-26,2026-09-19,no,no,Hotel stay for client visit
+E0511,EMP030,Tarun,Marketing,Bengaluru,hotel,5371,2026-02-04,2026-02-13,no,no,Hotel stay for client visit
+E0059,EMP009,Divya,Finance,Vijayawada,local_travel,1100,2026-05-26,2026-05-28,no,no,Cab for client meeting
+E0475,EMP018,Sanjay,HR,Vijayawada,meals,1262,2026-04-28,2026-05-13,no,no,Meals during business travel
+E0561,EMP018,Sanjay,HR,Guntur,local_travel,276,2026-08-26,2026-08-27,no,no,Cab for client meeting
+E0857,EMP023,Geeta,HR,Kolkata,equipment,11343,2026-01-09,2026-01-10,yes,no,Office equipment purchase
+E0748,EMP030,Tarun,Marketing,Kolkata,local_travel,1553,2026-03-25,2026-03-27,no,no,Cab for client meeting
+E0253,EMP002,Priya,Engineering,Hyderabad,local_travel,1311,2026-09-21,2026-09-24,no,no,Cab for client meeting
+E0022,EMP001,Ravi,Sales,Vijayawada,local_travel,1862,2026-03-04,2026-03-26,no,no,Cab for client meeting
+E0314,EMP006,Anil,Sales,Delhi,meals,1125,2026-08-20,2026-08-23,no,no,Meals during business travel
+E0460,EMP020,Varun,Marketing,Kolkata,meals,1416,2026-04-15,2026-04-30,no,no,Meals during business travel
+E0161,EMP014,Manoj,Finance,Mumbai,equipment,19096,2026-04-30,2026-05-04,yes,no,Office equipment purchase
+E0277,EMP028,Rohit,HR,Delhi,equipment,17905,2026-03-09,2026-03-19,yes,no,Office equipment purchase
+E0956,EMP023,Geeta,HR,Pune,hotel,8170,2026-03-12,2026-04-06,no,no,Hotel stay for client visit
+E0192,EMP005,Kiran,Marketing,Bengaluru,flight,9579,2026-09-18,2026-09-27,no,no,Economy flight for project work
+E0386,EMP026,Mohan,Sales,Kolkata,equipment,18613,2026-05-11,2026-06-02,yes,no,Office equipment purchase
+E0806,EMP019,Deepa,Finance,Mumbai,meals,461,2026-09-24,2026-09-26,no,no,Meals during business travel
+E0414,EMP015,Lakshmi,Marketing,Delhi,local_travel,1988,2026-07-13,2026-07-16,no,no,Cab for client meeting
+E0492,EMP008,Vikram,HR,Guntur,meals,441,2026-06-10,2026-06-14,no,no,Meals during business travel
+E0344,EMP019,Deepa,Finance,Pune,hotel,2209,2026-04-14,2026-04-26,no,no,Hotel stay for client visit
+E0770,EMP005,Kiran,Marketing,Vijayawada,meals,650,2026-07-24,2026-08-11,no,no,Meals during business travel
+E0309,EMP005,Kiran,Marketing,Mumbai,equipment,20827,2026-07-13,2026-07-25,yes,no,Office equipment purchase
+E0662,EMP011,Pooja,Sales,Pune,equipment,22644,2026-03-17,2026-04-10,yes,no,Office equipment purchase
+E0131,EMP028,Rohit,HR,Kolkata,meals,410,2026-09-02,2026-09-18,no,no,Meals during business travel
+E0664,EMP011,Pooja,Sales,Mumbai,flight,9223,2026-04-28,2026-05-20,no,no,Economy flight for project work
+E0872,EMP020,Varun,Marketing,Delhi,flight,15486,2026-03-20,2026-03-26,no,no,Economy flight for project work
+E0100,EMP013,Neha,HR,Kolkata,flight,3951,2026-06-26,2026-07-18,no,no,Economy flight for project work
+E0373,EMP020,Varun,Marketing,Hyderabad,hotel,4326,2026-06-25,2026-07-05,no,no,Hotel stay for client visit
+E0088,EMP006,Anil,Sales,Pune,hotel,2896,2026-01-30,2026-02-17,no,no,Hotel stay for client visit
+E0459,EMP003,Arjun,HR,Kolkata,local_travel,1702,2026-07-08,2026-07-17,no,no,Cab for client meeting
+E0331,EMP010,Rahul,Marketing,Hyderabad,equipment,22034,2026-09-09,2026-09-17,yes,no,Office equipment purchase
+E0215,EMP024,Ajay,Finance,Jaipur,meals,288,2026-09-28,2026-10-08,no,no,Meals during business travel
+E0467,EMP025,Rekha,Marketing,Bengaluru,equipment,23338,2026-04-22,2026-05-07,yes,no,Office equipment purchase
+E0122,EMP023,Geeta,HR,Kolkata,flight,10874,2026-01-13,2026-01-16,no,no,Economy flight for project work
+E0615,EMP004,Sneha,Finance,Guntur,hotel,3069,2026-02-11,2026-02-22,no,no,Hotel stay for client visit
+E0021,EMP013,Neha,HR,Jaipur,flight,5081,2026-09-01,2026-09-18,no,no,Economy flight for project work
+E0701,EMP012,Suresh,Engineering,Bengaluru,meals,873,2026-08-17,2026-09-06,no,no,Meals during business travel
+E0072,EMP004,Sneha,Finance,Guntur,equipment,1904,2026-05-18,2026-05-24,no,no,Office equipment purchase
+E0107,EMP007,Meera,Engineering,Mumbai,hotel,4025,2026-01-15,2026-02-04,no,no,Hotel stay for client visit
+E0271,EMP024,Ajay,Finance,Jaipur,meals,539,2026-08-17,2026-08-19,no,no,Meals during business travel
+E0861,EMP023,Geeta,HR,Chennai,flight,16732,2026-07-14,2026-07-26,no,no,Economy flight for project work
+E0436,EMP015,Lakshmi,Marketing,Guntur,hotel,3663,2026-04-30,2026-05-10,no,no,Hotel stay for client visit
+E0103,EMP006,Anil,Sales,Bengaluru,flight,18128,2026-01-30,2026-02-08,no,no,Economy flight for project work
